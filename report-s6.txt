@@ -1,0 +1,1130 @@
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ Run |    Time       Node    Res    Sol       Hash |      PrimalBound         DualBound     Gap%% | Name
+-----+---------------------------------------------+----------------------------------------------+-----------------
+   0 |     3.2          1     ok better   c6e9d978 |              302               302    0.0000 | pre_30n20b8                      MipLogLevel=2; miploglevel=2
+   1 |   496.1     158733     ok better   4209c0ff |       3311.17998        3311.17998    0.0000 | pre_50v-10                       MipLogLevel=2; miploglevel=2
+   2 |    61.3          1     ok better   33fb1f72 |                0                 0    0.0000 | pre_academictimetablesmall       MipLogLevel=2; miploglevel=2
+   3 |     6.8        388     ok better   d51cf460 |            26374             26374    0.0000 | pre_air05                        MipLogLevel=2; miploglevel=2
+   4 |     6.2          1     ok better   7b9e3247 |               -3                -3    0.0000 | pre_app1-1                       MipLogLevel=2; miploglevel=2
+   5 |   167.0        103     ok better   a5f005ec |              -41               -41    0.0000 | pre_app1-2                       MipLogLevel=2; miploglevel=2
+   6 |   509.4      11944     ok better   1287e756 |       90.0098802        90.0098802    0.0000 | pre_atlanta-ip                   MipLogLevel=2; miploglevel=2
+   7 |  1800.0     128412   stop better    6a40be9 |         24544.25        23232.5237       5.3 | pre_b1c1s1                       MipLogLevel=2; miploglevel=2
+   8 |     1.1          1     ok better   8f755dba |              754               754    0.0000 | pre_beasleyC3                    MipLogLevel=2; miploglevel=2
+   9 |     2.4       2386     ok better   de4ba82b |       6742.20002        6742.20002    0.0000 | pre_binkar10_1                   MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+  10 |   263.2      22110     ok better   664423e0 |       6205.21471        6205.21471    0.0000 | pre_blp-ar98                     MipLogLevel=2; miploglevel=2
+  11 |   104.1       7413     ok better   27352a1a |       4491.44758        4491.44758    0.0000 | pre_blp-ic98                     MipLogLevel=2; miploglevel=2
+  12 |     2.4          1     ok better   39d70c4d |                1                 1    0.0000 | pre_bnatt400                     MipLogLevel=2; miploglevel=2
+  13 |     7.9          1     ok     ok   782566e6 |            1e+20             1e+20        -- | pre_bnatt500                     MipLogLevel=2; miploglevel=2
+  14 |    15.1          1     ok better    255cc76 |               24                24    0.0000 | pre_brazil3                      MipLogLevel=2; miploglevel=2
+  15 |   285.7       9264     ok better   3ad5fc70 |       33283.8532        33283.8532    0.0000 | pre_buildingenergy               MipLogLevel=2; miploglevel=2
+  16 |     0.8          1     ok better   bde5a703 |                0                 0    0.0000 | pre_cbs-cta                      MipLogLevel=2; miploglevel=2
+  17 |     0.1          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex512-7          MipLogLevel=2; miploglevel=2
+  18 |     0.7          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex1024-7         MipLogLevel=2; miploglevel=2
+  19 |  1800.0     136956   stop better   5c88c5a9 |       56754461.7        55274449.8       2.6 | pre_cmflsp50-24-8-8              MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+  20 |    30.6       4891     ok better   f8cba3eb |              252               252    0.0000 | pre_CMS750_4                     MipLogLevel=2; miploglevel=2
+  21 |   179.4        426     ok better   6aed77f0 |       2639942.06        2639942.06    0.0000 | pre_co-100                       MipLogLevel=2; miploglevel=2
+  22 |    23.1         94     ok better   f16fd615 |              -12               -12    0.0000 | pre_cod105                       MipLogLevel=2; miploglevel=2
+  23 |     2.3          1     ok better   45dcf11c |                6                 6    0.0000 | pre_comp07-2idx                  MipLogLevel=2; miploglevel=2
+  24 |   518.7     187870     ok better   2471d5e4 |       25148940.6        25148940.6    0.0000 | pre_cost266-UUE                  MipLogLevel=2; miploglevel=2
+  25 |  1250.3        135     ok better   80b8d054 |                0                 0    0.0000 | pre_cryptanalysiskb128n5obj16    MipLogLevel=2; miploglevel=2
+  26 |   239.5      53348     ok better   957f21fa |              351               351    0.0000 | pre_csched007                    MipLogLevel=2; miploglevel=2
+  27 |    48.2      65147     ok better   cebb0080 |              173               173    0.0000 | pre_csched008                    MipLogLevel=2; miploglevel=2
+  28 |    17.6         14     ok better   d3e5ce05 |       576.344633        576.344633    0.0000 | pre_dano3_3                      MipLogLevel=2; miploglevel=2
+  29 |    33.5        171     ok better   33fc7234 |       576.924916        576.924916    0.0000 | pre_dano3_5                      MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+  30 |     1.8          1     ok better   2b107123 |             -160              -160    0.0000 | pre_decomp2                      MipLogLevel=2; miploglevel=2
+  31 |     1.2          2     ok better   6d6b0424 |       101282.647        101282.647    0.0000 | pre_drayage-25-23                MipLogLevel=2; miploglevel=2
+  32 |     0.4          1     ok better   6c4ae80f |       103333.874        103333.874    0.0000 | pre_drayage-100-23               MipLogLevel=2; miploglevel=2
+  33 |    23.4       3414     ok better   46dc7838 |       934.007916        934.007916    0.0000 | pre_eil33-2                      MipLogLevel=2; miploglevel=2
+  34 |     0.1          1     ok better   c2a21fcc |               37                37    0.0000 | pre_enlight_hard                 MipLogLevel=2; miploglevel=2
+  35 |     0.1          0     ok better   207d27bc |               81                81    0.0000 | pre_ex9                          MipLogLevel=2; miploglevel=2
+  36 |     0.1          0     ok better   207d27bc |              100               100    0.0000 | pre_ex10                         MipLogLevel=2; miploglevel=2
+  37 |     0.8          1     ok better   4ebf1467 |            65887             65887    0.0000 | pre_exp-1-500-5-5                MipLogLevel=2; miploglevel=2
+  38 |    42.1       1812     ok better   3cc47531 |              174               174    0.0000 | pre_fast0507                     MipLogLevel=2; miploglevel=2
+  39 |    44.5     158286     ok better   c4850ebe |              230               230    0.0000 | pre_fastxgemm-n2r6s0t2           MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+  40 |     5.5      20277     ok     ok   a74ff66e |            1e+20             1e+20        -- | pre_fhnw-binpack4-4              MipLogLevel=2; miploglevel=2
+  41 |     0.4          1     ok better   65c27aec |                0                 0    0.0000 | pre_fhnw-binpack4-48             MipLogLevel=2; miploglevel=2
+  42 |     2.3          1     ok better   4e550faa |              138               138    0.0000 | pre_fiball                       MipLogLevel=2; miploglevel=2
+  43 |   151.6    3743306     ok better   634b08fe |      -4783.73339       -4783.73339    0.0000 | pre_gen-ip002                    MipLogLevel=2; miploglevel=2
+  44 |     5.8      65681     ok better   d874a9cf |       6840.96564        6840.96564    0.0000 | pre_gen-ip054                    MipLogLevel=2; miploglevel=2
+  45 |    31.3          1     ok better   4d7ce034 |                1                 1    0.0000 | pre_gfd-schedulen180f7d50m30k18  MipLogLevel=2; miploglevel=2
+  46 |   121.5     370468     ok better    8e328c9 |    1.2000126e+09     1.2000126e+09    0.0000 | pre_glass4                       MipLogLevel=2; miploglevel=2
+  47 |   631.9     251736     ok better   2a043588 |               23                23    0.0000 | pre_glass-sc                     MipLogLevel=2; miploglevel=2
+  48 |   551.3    4096019     ok better   870d60d2 |      -2406733.37       -2406733.37    0.0000 | pre_gmu-35-40                    MipLogLevel=2; miploglevel=2
+  49 |   915.1    4231264     ok better    32be273 |      -2607958.33       -2607958.33    0.0000 | pre_gmu-35-50                    MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+  50 |   158.7      33433     ok better   bd7e8833 |               -9                -9    0.0000 | pre_graph20-20-1rand             MipLogLevel=2; miploglevel=2
+  51 |   130.6     251779     ok better   eb80cb81 |            19686             19686    0.0000 | pre_graphdraw-domain             MipLogLevel=2; miploglevel=2
+  52 |    12.2          2     ok better   2a3ec962 |       6382.09905        6382.09905    0.0000 | pre_h80x6320d                    MipLogLevel=2; miploglevel=2
+  53 |     2.7          1     ok better   b8249fda |            -2851             -2851    0.0000 | pre_hypothyroid-k1               MipLogLevel=2; miploglevel=2
+  54 |  1800.0    1688792   stop better    23d944a |       3941.99994        3934.00872    0.2027 | pre_ic97_potential               MipLogLevel=2; miploglevel=2
+  55 |   170.7     174448     ok better   efcd72b3 |             6375              6375    0.0000 | pre_icir97_tension               MipLogLevel=2; miploglevel=2
+  56 |     3.7         49     ok better   3c3c8202 |       12159.4928        12159.4928    0.0000 | pre_irp                          MipLogLevel=2; miploglevel=2
+  57 |    44.8       1482     ok better   e2308743 |       204.081749        204.081749    0.0000 | pre_istanbul-no-cutoff           MipLogLevel=2; miploglevel=2
+  58 |    12.8          1     ok better   70e3317a |            -3288             -3288    0.0000 | pre_k1mushroom                   MipLogLevel=2; miploglevel=2
+  59 |    39.7       4671     ok better   596508a2 |               24                24    0.0000 | pre_lectsched-5-obj              MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+  60 |   171.2      32070     ok better    609662a |        404227536         404227536    0.0000 | pre_leo1                         MipLogLevel=2; miploglevel=2
+  61 |   453.0      59179     ok better   309b92fd |        404077441         404077441    0.0000 | pre_leo2                         MipLogLevel=2; miploglevel=2
+  62 |   601.2      14958     ok better   552c735c |          1480195           1480195    0.0000 | pre_lotsize                      MipLogLevel=2; miploglevel=2
+  63 |   432.6    8865101     ok better   944e8291 |      0.026798656       0.026798656    0.0000 | pre_mad                          MipLogLevel=2; miploglevel=2
+  64 |    46.2        588     ok better   2b4d2255 |             -495              -495    0.0000 | pre_map10                        MipLogLevel=2; miploglevel=2
+  65 |   126.0       2885     ok better   84637866 |             -111              -111    0.0000 | pre_map16715-04                  MipLogLevel=2; miploglevel=2
+  66 |   126.3    1957382     ok better   e4802677 |      0.999999961       0.999999961    0.0000 | pre_markshare2                   MipLogLevel=2; miploglevel=2
+  67 |     0.5       2775     ok better   af784385 |                1                 1    0.0000 | pre_markshare_4_0                MipLogLevel=2; miploglevel=2
+  68 |    43.2    1573875     ok better   2a60bf94 |       11801.1857        11801.1857    0.0000 | pre_mas74                        MipLogLevel=2; miploglevel=2
+  69 |     5.4     129578     ok better   54a902b0 |       40005.0541        40005.0541    0.0000 | pre_mas76                        MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+  70 |     3.3          1     ok better   5db307c8 |            11689             11689    0.0000 | pre_mc11                         MipLogLevel=2; miploglevel=2
+  71 |    26.6       3618     ok better   acd6a043 |           211913            211913    0.0000 | pre_mcsched                      MipLogLevel=2; miploglevel=2
+  72 |     0.9       1180     ok better   a193d4b2 |           -52301            -52301    0.0000 | pre_mik-250-20-75-4              MipLogLevel=2; miploglevel=2
+  73 |   210.0      49675     ok better   ba3f11a1 |       326481.143        326481.143    0.0000 | pre_milo-v12-6-r2-40-1           MipLogLevel=2; miploglevel=2
+  74 |  1800.0        287   stop better   248a23c9 |       192740.616        96299.0215      50.0 | pre_momentum1                    MipLogLevel=2; miploglevel=2
+  75 |    62.9       4748     ok better   59a8b4f5 |      0.055333761       0.055333761    0.0000 | pre_mushroom-best                MipLogLevel=2; miploglevel=2
+  76 |    10.8         13     ok better   ed0b5ac4 |           -21718            -21718    0.0000 | pre_mzzv11                       MipLogLevel=2; miploglevel=2
+  77 |     6.2          1     ok better   ab99b664 |           -20540            -20540    0.0000 | pre_mzzv42z                      MipLogLevel=2; miploglevel=2
+  78 |    18.1        478     ok better   d1c58925 |            52200             52200    0.0000 | pre_n2seq36q                     MipLogLevel=2; miploglevel=2
+  79 |    25.5       7763     ok better   c33b2f54 |           130800            130800    0.0000 | pre_n3div36                      MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+  80 |     3.1        165     ok better   ccb89b04 |             8105              8105    0.0000 | pre_n5-3                         MipLogLevel=2; miploglevel=2
+  81 |    25.5     629384     ok better   cf7aa4c3 |               15                15    0.0000 | pre_neos5                        MipLogLevel=2; miploglevel=2
+  82 |     2.3          1     ok better   a6fb8257 |            -3719             -3719    0.0000 | pre_neos8                        MipLogLevel=2; miploglevel=2
+  83 |     5.3      10745     ok better   9a5ab202 |      0.150002577       0.150002577    0.0000 | pre_neos17                       MipLogLevel=2; miploglevel=2
+  84 |     0.1        541     ok     ok    7c43391 |            1e+20             1e+20        -- | pre_neos859080                   MipLogLevel=2; miploglevel=2
+  85 |    81.5          2     ok better    eebef90 |              203               203    0.0000 | pre_neos-631710                  MipLogLevel=2; miploglevel=2
+  86 |    66.5       3964     ok better   d88e9260 |           184380            184380    0.0000 | pre_neos-662469                  MipLogLevel=2; miploglevel=2
+  87 |     1.5          1     ok better   cf5d2ba5 |               30                30    0.0000 | pre_neos-787933                  MipLogLevel=2; miploglevel=2
+  88 |     0.7          1     ok better   61b02c22 |        112.00152         112.00152    0.0000 | pre_neos-827175                  MipLogLevel=2; miploglevel=2
+  89 |   253.1         42     ok better   46e9b844 |        2351.4031         2351.4031    0.0000 | pre_neos-848589                  MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+  90 |     3.1          1     ok better   4525b9e0 |             3201              3201    0.0000 | pre_neos-860300                  MipLogLevel=2; miploglevel=2
+  91 |  1800.0       6187   stop better    4d7aa7c |       113.663835        113.385124    0.2452 | pre_neos-873061                  MipLogLevel=2; miploglevel=2
+  92 |  1800.0     829581   stop better   876402bb |            55.35             52.16       5.8 | pre_neos-911970                  MipLogLevel=2; miploglevel=2
+  93 |    16.8         31     ok better    cd7a801 |              318               318    0.0000 | pre_neos-933966                  MipLogLevel=2; miploglevel=2
+  94 |     4.5          1     ok better   c7577d5d |                4                 4    0.0000 | pre_neos-950242                  MipLogLevel=2; miploglevel=2
+  95 |     8.2          1     ok better   857dfb61 |      -237.756681       -237.756681    0.0000 | pre_neos-957323                  MipLogLevel=2; miploglevel=2
+  96 |    25.9        127     ok better   484a29cd |             -238              -238    0.0000 | pre_neos-960392                  MipLogLevel=2; miploglevel=2
+  97 |     3.8          1     ok better   29af9be1 |              161               161    0.0000 | pre_neos-1122047                 MipLogLevel=2; miploglevel=2
+  98 |     0.6          1     ok better   7ad9adaa |             -309              -309    0.0000 | pre_neos-1171448                 MipLogLevel=2; miploglevel=2
+  99 |    17.9       1050     ok better   575f02d0 |             -195              -195    0.0000 | pre_neos-1171737                 MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 100 |   206.5       2050     ok better   8f033aaa |               46                46    0.0000 | pre_neos-1354092                 MipLogLevel=2; miploglevel=2
+ 101 |     9.1         11     ok better   3eeec189 |           -17783            -17783    0.0000 | pre_neos-1445765                 MipLogLevel=2; miploglevel=2
+ 102 |    61.1       6300     ok better   7663c9bd |              176               176    0.0000 | pre_neos-1456979                 MipLogLevel=2; miploglevel=2
+ 103 |     7.9        411     ok better     dc94d7 |               91                91    0.0000 | pre_neos-1582420                 MipLogLevel=2; miploglevel=2
+ 104 |   462.6    5540079     ok better   4685bff3 |         1.810748          1.810748    0.0000 | pre_neos-2657525-crna            MipLogLevel=2; miploglevel=2
+ 105 |    29.5      19572     ok better   d4fac281 |           2008.2            2008.2    0.0000 | pre_neos-2746589-doon            MipLogLevel=2; miploglevel=2
+ 106 |     9.1       1750     ok better   646e8b8d |      -2.38806169       -2.38806169    0.0000 | pre_neos-2978193-inde            MipLogLevel=2; miploglevel=2
+ 107 |     2.1          1     ok better   45a4e0f0 |       -607702988        -607702988    0.0000 | pre_neos-2987310-joes            MipLogLevel=2; miploglevel=2
+ 108 |     1.4          1     ok better   133e3341 |                0                 0    0.0000 | pre_neos-3004026-krka            MipLogLevel=2; miploglevel=2
+ 109 |     1.6       6739     ok better   c3d77d46 |             1600              1600    0.0000 | pre_neos-3046615-murg            MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 110 |     3.0       3040     ok better   8da77e34 |          6307996           6307996    0.0000 | pre_neos-3083819-nubu            MipLogLevel=2; miploglevel=2
+ 111 |    24.7        115     ok better   d33858f4 |            71320             71320    0.0000 | pre_neos-3216931-puriri          MipLogLevel=2; miploglevel=2
+ 112 |     0.9          1     ok better   169d02c2 |              453               453    0.0000 | pre_neos-3381206-awhea           MipLogLevel=2; miploglevel=2
+ 113 |    45.3       1054     ok better   78df27b1 |          0.06725           0.06725    0.0000 | pre_neos-3402294-bobin           MipLogLevel=2; miploglevel=2
+ 114 |   156.3       7053     ok better   8267b185 |            -34.7             -34.7    0.0000 | pre_neos-3555904-turama          MipLogLevel=2; miploglevel=2
+ 115 |    10.8       3663     ok better   5f28c018 |        988585.62         988585.62    0.0000 | pre_neos-3627168-kasai           MipLogLevel=2; miploglevel=2
+ 116 |   211.2        538     ok     ok   444a17c1 |            1e+20             1e+20        -- | pre_neos-3988577-wolgan          MipLogLevel=2; miploglevel=2
+ 117 |    54.9         15     ok better   db13d287 |           2.1416            2.1416    0.0000 | pre_neos-4300652-rahue           MipLogLevel=2; miploglevel=2
+ 118 |   152.6         16     ok better   d9c817b2 |         33.38473          33.38473    0.0000 | pre_neos-4387871-tavua           MipLogLevel=2; miploglevel=2
+ 119 |    22.8          3     ok better   eaf62a00 |        45.370167         45.370167    0.0000 | pre_neos-4413714-turia           MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 120 |    62.7        367     ok better   2a4e15b4 |             61.6              61.6    0.0000 | pre_neos-4532248-waihi           MipLogLevel=2; miploglevel=2
+ 121 |   122.5       1578     ok better   8872abba |        27265.706         27265.706    0.0000 | pre_neos-4647030-tutaki          MipLogLevel=2; miploglevel=2
+ 122 |    10.3       1126     ok better    5e5166d |       25009.6634        25009.6634    0.0000 | pre_neos-4722843-widden          MipLogLevel=2; miploglevel=2
+ 123 |    29.8      15106     ok better   36b88ac8 |        283627957         283627957    0.0000 | pre_neos-4738912-atrato          MipLogLevel=2; miploglevel=2
+ 124 |    48.8        431     ok better    ca94309 |       1613.03885        1613.03885    0.0000 | pre_neos-4763324-toguru          MipLogLevel=2; miploglevel=2
+ 125 |   350.1     242837     ok better   dfc99c09 |          2612710           2612710    0.0000 | pre_neos-4954672-berkel          MipLogLevel=2; miploglevel=2
+ 126 |    84.2         15     ok better   46314dd7 |              182               182    0.0000 | pre_neos-5052403-cygnet          MipLogLevel=2; miploglevel=2
+ 127 |  1545.9     119553     ok better   d7c4d7f6 |             6260              6260    0.0000 | pre_neos-5093327-huahum          MipLogLevel=2; miploglevel=2
+ 128 |   226.6      73890     ok better   6463792d |             3645              3645    0.0000 | pre_neos-5107597-kakapo          MipLogLevel=2; miploglevel=2
+ 129 |   105.4      15373     ok better   3443a378 |      0.110287132       0.110287132    0.0000 | pre_neos-5188808-nattai          MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 130 |   186.6      30414     ok better   f575213e |      0.003835496       0.003835496    0.0000 | pre_neos-5195221-niemur          MipLogLevel=2; miploglevel=2
+ 131 |     1.7          1     ok better   f79e215f |              214               214    0.0000 | pre_net12                        MipLogLevel=2; miploglevel=2
+ 132 |   109.5         51     ok better   3e709b80 |              242               242    0.0000 | pre_netdiversion                 MipLogLevel=2; miploglevel=2
+ 133 |    53.1       1688     ok better   16e51e78 |              231               231    0.0000 | pre_nexp-150-20-8-5              MipLogLevel=2; miploglevel=2
+ 134 |   731.3       1214     ok better   a6d35f83 |                0                 0    0.0000 | pre_ns1116954                    MipLogLevel=2; miploglevel=2
+ 135 |     3.8        127     ok better   8d2c4170 |                2                 2    0.0000 | pre_ns1208400                    MipLogLevel=2; miploglevel=2
+ 136 |   125.4         51     ok better   ef1255cc |      -1524.33333       -1524.33333    0.0000 | pre_ns1644855                    MipLogLevel=2; miploglevel=2
+ 137 |   805.1        518     ok better   aaeafd0a |      -549.214385       -549.214385    0.0000 | pre_ns1760995                    MipLogLevel=2; miploglevel=2
+ 138 |    10.3       2018     ok better   959d68bd |            20622             20622    0.0000 | pre_ns1830653                    MipLogLevel=2; miploglevel=2
+ 139 |    45.0       7995     ok better   e49208d2 |                0                 0    0.0000 | pre_ns1952667                    MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 140 |     1.2        421     ok better   f92116b0 |            53905             53905    0.0000 | pre_nu25-pr12                    MipLogLevel=2; miploglevel=2
+ 141 |     6.7          7     ok better   bd563006 |               58                58    0.0000 | pre_nursesched-sprint02          MipLogLevel=2; miploglevel=2
+ 142 |     2.3          1     ok better   6370398e |            16862             16862    0.0000 | pre_nw04                         MipLogLevel=2; miploglevel=2
+ 143 |     0.7          1     ok better   9f8bb2ff |            15078             15078    0.0000 | pre_p200x1188c                   MipLogLevel=2; miploglevel=2
+ 144 |     3.5          1     ok better   e94e48d4 |                1                 1    0.0000 | pre_peg-solitaire-a3             MipLogLevel=2; miploglevel=2
+ 145 |     5.2        667     ok better   4bfadfb9 |      -14339.3534       -14339.3534    0.0000 | pre_pg5_34                       MipLogLevel=2; miploglevel=2
+ 146 |     3.2        373     ok better   356805aa |      -8674.34261       -8674.34261    0.0000 | pre_pg                           MipLogLevel=2; miploglevel=2
+ 147 |  1581.0      13452     ok better    7fc9c7b |       2623271.33        2623271.33    0.0000 | pre_physiciansched3-3            MipLogLevel=2; miploglevel=2
+ 148 |     0.9          1     ok better   dc3992af |            49324             49324    0.0000 | pre_physiciansched6-2            MipLogLevel=2; miploglevel=2
+ 149 |     3.3          1     ok better   e632f4ae |           125055            125055    0.0000 | pre_piperout-08                  MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 150 |     5.2          1     ok better   bb0af971 |             8124              8124    0.0000 | pre_piperout-27                  MipLogLevel=2; miploglevel=2
+ 151 |    38.7     186222     ok better    16f7277 |               11                11    0.0000 | pre_pk1                          MipLogLevel=2; miploglevel=2
+ 152 |  1800.0      78326   stop better    3d48db9 |             1750        1741.73449    0.4723 | pre_proteindesign122trx11p8      MipLogLevel=2; miploglevel=2
+ 153 |     3.5          5     ok better   d0ace8f6 |              340               340    0.0000 | pre_qap10                        MipLogLevel=2; miploglevel=2
+ 154 |   136.4      67671     ok better   c843bebd |            17566             17566    0.0000 | pre_radiationm18-12-05           MipLogLevel=2; miploglevel=2
+ 155 |   321.0         47     ok better    b065a49 |      -70.5699643       -70.5699643    0.0000 | pre_rail01                       MipLogLevel=2; miploglevel=2
+ 156 |  1800.0        191   stop better   75df5d6b |      -200.388802       -202.858649       1.2 | pre_rail02                       MipLogLevel=2; miploglevel=2
+ 157 |    43.6       1760     ok better   38c14500 |              174               174    0.0000 | pre_rail507                      MipLogLevel=2; miploglevel=2
+ 158 |   112.0      40098     ok better   e8c9d4f2 |             3712              3712    0.0000 | pre_ran14x18-disj-8              MipLogLevel=2; miploglevel=2
+ 159 |    50.5      27732     ok better   342ce484 |       165395.275        165395.275    0.0000 | pre_rd-rplusc-21                 MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 160 |  1119.4    1333583     ok better   b428d5b4 |      -36800603.2       -36800603.2    0.0000 | pre_reblock115                   MipLogLevel=2; miploglevel=2
+ 161 |    12.9       1453     ok better   2e51e512 |              423               423    0.0000 | pre_rmatr100-p10                 MipLogLevel=2; miploglevel=2
+ 162 |   124.9      93962     ok better   4a2add4b |         -6020203          -6020203    0.0000 | pre_rocI-4-11                    MipLogLevel=2; miploglevel=2
+ 163 |    49.4       6526     ok better   5e325e73 |            11460             11460    0.0000 | pre_rococoC10-001000             MipLogLevel=2; miploglevel=2
+ 164 |    40.1       1509     ok better   908c2e4d |      -63.2084921       -63.2084921    0.0000 | pre_roi2alpha3n4                 MipLogLevel=2; miploglevel=2
+ 165 |  1369.4      13149     ok better   600147ba |      -52.3222744       -52.3222744    0.0000 | pre_roi5alpha10n8                MipLogLevel=2; miploglevel=2
+ 166 |     6.9        898     ok better   1a95f7ec |            12890             12890    0.0000 | pre_roll3000                     MipLogLevel=2; miploglevel=2
+ 167 |    79.1        195     ok better   691a96db |     -0.171780003      -0.171780003    0.0000 | pre_s250r10                      MipLogLevel=2; miploglevel=2
+ 168 |    57.5        501     ok better   7e20d7d4 |              -19               -19    0.0000 | pre_satellites2-40               MipLogLevel=2; miploglevel=2
+ 169 |    47.6        576     ok better   dd6b8916 |              -19               -19    0.0000 | pre_satellites2-60-fs            MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 170 |   151.1          1     ok better   792804d2 |           3217.7            3217.7    0.0000 | pre_savsched1                    MipLogLevel=2; miploglevel=2
+ 171 |   691.8     313222     ok better   e38f8180 |      -230.989162       -230.989162    0.0000 | pre_sct2                         MipLogLevel=2; miploglevel=2
+ 172 |    13.9       1819     ok better   4048ba69 |       410.763701        410.763701    0.0000 | pre_seymour1                     MipLogLevel=2; miploglevel=2
+ 173 |  1442.8     145387     ok better   c5a85a08 |              423               423    0.0000 | pre_seymour                      MipLogLevel=2; miploglevel=2
+ 174 |   750.7      23492     ok better   cc394b5c |       8128831.18        8128831.18    0.0000 | pre_sing44                       MipLogLevel=2; miploglevel=2
+ 175 |  1310.5      61620     ok better   52bd59f5 |       7753674.85        7753674.85    0.0000 | pre_sing326                      MipLogLevel=2; miploglevel=2
+ 176 |   192.1      18755     ok better   85a2d19f |        660705646         660705646    0.0000 | pre_sp97ar                       MipLogLevel=2; miploglevel=2
+ 177 |   121.2      12985     ok better   29484d8f |        529740623         529740623    0.0000 | pre_sp98ar                       MipLogLevel=2; miploglevel=2
+ 178 |     0.2          1     ok better   87c5061f |               69                69    0.0000 | pre_sp150x300d                   MipLogLevel=2; miploglevel=2
+ 179 |    66.9          1     ok better   72d67a49 |             -394              -394    0.0000 | pre_splice1k1                    MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 180 |  1102.1       2793     ok better   a06e262b |               15                15    0.0000 | pre_square41                     MipLogLevel=2; miploglevel=2
+ 181 |   101.7        599     ok better   aaee15c0 |       51906.4774        51906.4774    0.0000 | pre_supportcase6                 MipLogLevel=2; miploglevel=2
+ 182 |    34.9          3     ok better   b6dfc955 |      -1132.22325       -1132.22325    0.0000 | pre_supportcase7                 MipLogLevel=2; miploglevel=2
+ 183 |     4.3         31     ok better    afed7d1 |               48                48    0.0000 | pre_supportcase18                MipLogLevel=2; miploglevel=2
+ 184 |  1800.0    2020302   stop better   9cb720ab |       1745.12418        1622.84876       7.0 | pre_supportcase26                MipLogLevel=2; miploglevel=2
+ 185 |    30.9       6696     ok better   5f5ca171 |             -345              -345    0.0000 | pre_supportcase33                MipLogLevel=2; miploglevel=2
+ 186 |   212.1      26147     ok better   a6b2f913 |       24256.3123        24256.3123    0.0000 | pre_supportcase40                MipLogLevel=2; miploglevel=2
+ 187 |   222.6      89145     ok better   13410678 |       7.75863072        7.75863072    0.0000 | pre_supportcase42                MipLogLevel=2; miploglevel=2
+ 188 |     5.0       1150     ok better   c11ef155 |       379.071296        379.071296    0.0000 | pre_swath1                       MipLogLevel=2; miploglevel=2
+ 189 |    42.2      14403     ok better   a52b5783 |       397.761344        397.761344    0.0000 | pre_swath3                       MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 190 |   106.1        112     ok better   3553aaad |       24.1631944        24.1631944    0.0000 | pre_tbfp-network                 MipLogLevel=2; miploglevel=2
+ 191 |   213.4          1     ok better   c3384818 |            40417             40417    0.0000 | pre_thor50dday                   MipLogLevel=2; miploglevel=2
+ 192 |    27.4      21534     ok better    a99a522 |           764772            764772    0.0000 | pre_timtab1                      MipLogLevel=2; miploglevel=2
+ 193 |   100.1     147840     ok better   a665864c |           130596            130596    0.0000 | pre_tr12-30                      MipLogLevel=2; miploglevel=2
+ 194 |  1800.0    1216166   stop better   efe6e0fe |            72020        36342.1502      49.5 | pre_traininstance2               MipLogLevel=2; miploglevel=2
+ 195 |    17.5      63333     ok better   b925e5f7 |            28290             28290    0.0000 | pre_traininstance6               MipLogLevel=2; miploglevel=2
+ 196 |   173.3      22326     ok better   eb9a43d1 |          5189487           5189487    0.0000 | pre_trento1                      MipLogLevel=2; miploglevel=2
+ 197 |    11.6          1     ok better   4d020f04 |          22.8681           22.8681    0.0000 | pre_triptim1                     MipLogLevel=2; miploglevel=2
+ 198 |    43.4       3113     ok better   d6611dba |       11507.4051        11507.4051    0.0000 | pre_uccase12                     MipLogLevel=2; miploglevel=2
+ 199 |   159.6      17584     ok better   3545abca |              314               314    0.0000 | pre_uct-subprob                  MipLogLevel=2; miploglevel=2
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 200 |    44.5          8     ok better   e510e64d |       19635558.2        19635558.2    0.0000 | pre_unitcal_7                    MipLogLevel=2; miploglevel=2
+ 201 |   190.7     318667     ok better   f4c6e4d6 |         -149.375          -149.375    0.0000 | pre_var-smallemery-m6j6          MipLogLevel=2; miploglevel=2
+ 202 |     2.7        293     ok better   4783f6b5 |              302               302    0.0000 | pre_30n20b8                      MipLogLevel=2; CutLevel=0
+ 203 |  1800.0   11555824   stop better   1dff7e4f |       3329.66999         3114.6266       6.5 | pre_50v-10                       MipLogLevel=2; CutLevel=0
+ 204 |  1800.0     172239   stop better   324de7d0 |                2                 0        -- | pre_academictimetablesmall       MipLogLevel=2; CutLevel=0
+ 205 |     4.6        635     ok better   b7eee2d9 |            26374             26374    0.0000 | pre_air05                        MipLogLevel=2; CutLevel=0
+ 206 |     5.4         15     ok better   bb8d991e |               -3                -3    0.0000 | pre_app1-1                       MipLogLevel=2; CutLevel=0
+ 207 |    63.2         61     ok better   e5c43178 |              -41               -41    0.0000 | pre_app1-2                       MipLogLevel=2; CutLevel=0
+ 208 |   402.4      22799     ok better   e50cf0c7 |       90.0098786        90.0098786    0.0000 | pre_atlanta-ip                   MipLogLevel=2; CutLevel=0
+ 209 |  1800.0    3969498   stop better   a50a582b |         24544.25        15787.9097      35.7 | pre_b1c1s1                       MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 210 |  1800.0   16196794   stop better   af6f970d |              770         367.95122      52.2 | pre_beasleyC3                    MipLogLevel=2; CutLevel=0
+ 211 |   176.3    1413316     ok better   acda6107 |       6742.20002        6742.20002    0.0000 | pre_binkar10_1                   MipLogLevel=2; CutLevel=0
+ 212 |  1800.0     863350   stop better   5e44b529 |       6231.95917        6120.17662       1.8 | pre_blp-ar98                     MipLogLevel=2; CutLevel=0
+ 213 |  1065.1     837313     ok better   1029f5fd |       4491.44758        4491.44758    0.0000 | pre_blp-ic98                     MipLogLevel=2; CutLevel=0
+ 214 |     2.2        415     ok better   fbd4711e |                1                 1    0.0000 | pre_bnatt400                     MipLogLevel=2; CutLevel=0
+ 215 |     7.9       2080     ok     ok   d2352feb |            1e+20             1e+20        -- | pre_bnatt500                     MipLogLevel=2; CutLevel=0
+ 216 |   794.7      42917     ok better   4de9fccb |               24                24    0.0000 | pre_brazil3                      MipLogLevel=2; CutLevel=0
+ 217 |  1800.0     398652   stop better   1fabba97 |       33285.0416        33283.8417    0.0036 | pre_buildingenergy               MipLogLevel=2; CutLevel=0
+ 218 |     0.8          1     ok better   bde5a703 |                0                 0    0.0000 | pre_cbs-cta                      MipLogLevel=2; CutLevel=0
+ 219 |     0.2          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex512-7          MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 220 |     0.7          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex1024-7         MipLogLevel=2; CutLevel=0
+ 221 |   882.8     136494     ok better   1ed747a8 |       55789389.9        55789389.9    0.0000 | pre_cmflsp50-24-8-8              MipLogLevel=2; CutLevel=0
+ 222 |  1800.0    1158883   stop better   c6ed0cf6 |              390               250      35.9 | pre_CMS750_4                     MipLogLevel=2; CutLevel=0
+ 223 |  1800.0     915547   stop better    74f2099 |       2642948.87        2544821.09       3.7 | pre_co-100                       MipLogLevel=2; CutLevel=0
+ 224 |    16.0         94     ok better   f16fd615 |              -12               -12    0.0000 | pre_cod105                       MipLogLevel=2; CutLevel=0
+ 225 |     2.5          1     ok better   45dcf11c |                6                 6    0.0000 | pre_comp07-2idx                  MipLogLevel=2; CutLevel=0
+ 226 |  1800.0    6303736   stop better   581c2652 |       25148940.6        24242625.6       3.6 | pre_cost266-UUE                  MipLogLevel=2; CutLevel=0
+ 227 |  1378.8       3934     ok better   331542bf |                0                 0    0.0000 | pre_cryptanalysiskb128n5obj16    MipLogLevel=2; CutLevel=0
+ 228 |   620.4    3263205     ok better   c4374070 |              351               351    0.0000 | pre_csched007                    MipLogLevel=2; CutLevel=0
+ 229 |     8.0      31229     ok better   62c52962 |              173               173    0.0000 | pre_csched008                    MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 230 |    15.7         21     ok better   33ee9299 |       576.344633        576.344633    0.0000 | pre_dano3_3                      MipLogLevel=2; CutLevel=0
+ 231 |    70.7        999     ok better   b7fa7c96 |       576.924916        576.924916    0.0000 | pre_dano3_5                      MipLogLevel=2; CutLevel=0
+ 232 |     2.1        187     ok better   6bf6f50d |             -160              -160    0.0000 | pre_decomp2                      MipLogLevel=2; CutLevel=0
+ 233 |   127.4     191875     ok better   adaa93f7 |       101282.647        101282.647    0.0000 | pre_drayage-25-23                MipLogLevel=2; CutLevel=0
+ 234 |     0.3          1     ok better   6c4ae80f |       103333.874        103333.874    0.0000 | pre_drayage-100-23               MipLogLevel=2; CutLevel=0
+ 235 |    12.2       3434     ok better   c6c540bf |       934.007916        934.007916    0.0000 | pre_eil33-2                      MipLogLevel=2; CutLevel=0
+ 236 |     0.1          1     ok better   c2a21fcc |               37                37    0.0000 | pre_enlight_hard                 MipLogLevel=2; CutLevel=0
+ 237 |     0.1          0     ok better   207d27bc |               81                81    0.0000 | pre_ex9                          MipLogLevel=2; CutLevel=0
+ 238 |     0.1          0     ok better   207d27bc |              100               100    0.0000 | pre_ex10                         MipLogLevel=2; CutLevel=0
+ 239 |  1800.0   43612313   stop better   ae9f14f6 |            70503        46821.0298      33.6 | pre_exp-1-500-5-5                MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 240 |    29.8       1204     ok better   31d2ddd5 |              174               174    0.0000 | pre_fast0507                     MipLogLevel=2; CutLevel=0
+ 241 |    40.1     184516     ok better   878c3f4e |              230               230    0.0000 | pre_fastxgemm-n2r6s0t2           MipLogLevel=2; CutLevel=0
+ 242 |     4.4      86810     ok     ok   c15a059b |            1e+20             1e+20        -- | pre_fhnw-binpack4-4              MipLogLevel=2; CutLevel=0
+ 243 |     0.4          1     ok better   65c27aec |                0                 0    0.0000 | pre_fhnw-binpack4-48             MipLogLevel=2; CutLevel=0
+ 244 |     2.0          1     ok better   4e550faa |              138               138    0.0000 | pre_fiball                       MipLogLevel=2; CutLevel=0
+ 245 |   150.4    3743306     ok better   634b08fe |      -4783.73339       -4783.73339    0.0000 | pre_gen-ip002                    MipLogLevel=2; CutLevel=0
+ 246 |     5.9      65681     ok better   d874a9cf |       6840.96564        6840.96564    0.0000 | pre_gen-ip054                    MipLogLevel=2; CutLevel=0
+ 247 |    32.2          1     ok better   4d7ce034 |                1                 1    0.0000 | pre_gfd-schedulen180f7d50m30k18  MipLogLevel=2; CutLevel=0
+ 248 |    36.7     675167     ok better   adfe36c7 |    1.2000126e+09     1.2000126e+09    0.0000 | pre_glass4                       MipLogLevel=2; CutLevel=0
+ 249 |   632.8     254294     ok better   666673bb |               23                23    0.0000 | pre_glass-sc                     MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 250 |  1800.0   30646362   stop better   637617cc |      -2406163.37        -2406856.6    0.0288 | pre_gmu-35-40                    MipLogLevel=2; CutLevel=0
+ 251 |  1800.0   25842906   stop better   e1b1f0e7 |       -2607755.6       -2608059.85    0.0117 | pre_gmu-35-50                    MipLogLevel=2; CutLevel=0
+ 252 |  1800.0   12105093   stop better   fef3df76 |               -9               -10      10.0 | pre_graph20-20-1rand             MipLogLevel=2; CutLevel=0
+ 253 |    42.2     551380     ok better   a5ca0402 |            19686             19686    0.0000 | pre_graphdraw-domain             MipLogLevel=2; CutLevel=0
+ 254 |  1800.0    3172927   stop better   34495ebb |        6415.4669        5825.85285       9.2 | pre_h80x6320d                    MipLogLevel=2; CutLevel=0
+ 255 |     2.3          1     ok better   b8249fda |            -2851             -2851    0.0000 | pre_hypothyroid-k1               MipLogLevel=2; CutLevel=0
+ 256 |  1800.0   20884049   stop better   6c109671 |             3942              3912    0.7610 | pre_ic97_potential               MipLogLevel=2; CutLevel=0
+ 257 |   358.7    1230777     ok better   462e2b71 |             6375              6375    0.0000 | pre_icir97_tension               MipLogLevel=2; CutLevel=0
+ 258 |     2.3        139     ok better   7cac044c |       12159.4928        12159.4928    0.0000 | pre_irp                          MipLogLevel=2; CutLevel=0
+ 259 |    16.3       2726     ok better   682d1b46 |       204.081749        204.081749    0.0000 | pre_istanbul-no-cutoff           MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 260 |    12.1          1     ok better   70e3317a |            -3288             -3288    0.0000 | pre_k1mushroom                   MipLogLevel=2; CutLevel=0
+ 261 |    45.5      37470     ok better   5aa64ea5 |               24                24    0.0000 | pre_lectsched-5-obj              MipLogLevel=2; CutLevel=0
+ 262 |  1800.0    1806747   stop better   54b3136e |        414096860         397125276       4.1 | pre_leo1                         MipLogLevel=2; CutLevel=0
+ 263 |  1800.0    1148347   stop better   586593be |        419187856         396624437       5.4 | pre_leo2                         MipLogLevel=2; CutLevel=0
+ 264 |  1800.0   15853370   stop better   5c8d51c7 |          2141763        444384.921      79.3 | pre_lotsize                      MipLogLevel=2; CutLevel=0
+ 265 |   323.3    8131666     ok better   2a1a4c07 |           0.0268            0.0268    0.0000 | pre_mad                          MipLogLevel=2; CutLevel=0
+ 266 |    42.9       1599     ok better   ce28e8e0 |             -495              -495    0.0000 | pre_map10                        MipLogLevel=2; CutLevel=0
+ 267 |    75.5       3145     ok better    6acaae0 |             -111              -111    0.0000 | pre_map16715-04                  MipLogLevel=2; CutLevel=0
+ 268 |   112.5    1763396     ok better   f18c1226 |                1                 1    0.0000 | pre_markshare2                   MipLogLevel=2; CutLevel=0
+ 269 |     0.5       3460     ok better   52a996f6 |                1                 1    0.0000 | pre_markshare_4_0                MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 270 |    35.9    1511368     ok better   1b90e0a5 |       11801.1857        11801.1857    0.0000 | pre_mas74                        MipLogLevel=2; CutLevel=0
+ 271 |     3.0      97179     ok better   51fa92c3 |       40005.0541        40005.0541    0.0000 | pre_mas76                        MipLogLevel=2; CutLevel=0
+ 272 |  1800.0   12981498   stop better   49223148 |            12090        2222.68396      81.6 | pre_mc11                         MipLogLevel=2; CutLevel=0
+ 273 |    17.1      23110     ok better   d288e826 |           211913            211913    0.0000 | pre_mcsched                      MipLogLevel=2; CutLevel=0
+ 274 |     3.4     131808     ok better   5a26a481 |           -52301            -52301    0.0000 | pre_mik-250-20-75-4              MipLogLevel=2; CutLevel=0
+ 275 |  1800.0    5928867   stop better   90ce589a |       326481.143        283868.386      13.1 | pre_milo-v12-6-r2-40-1           MipLogLevel=2; CutLevel=0
+ 276 |  1800.0     408972   stop better   7e7476f8 |       109143.494        105963.881       2.9 | pre_momentum1                    MipLogLevel=2; CutLevel=0
+ 277 |    63.3      16237     ok better   a1cb03df |      0.055333761       0.055333761    0.0000 | pre_mushroom-best                MipLogLevel=2; CutLevel=0
+ 278 |    43.4      12573     ok better   91c0b60e |           -21718            -21718    0.0000 | pre_mzzv11                       MipLogLevel=2; CutLevel=0
+ 279 |    12.3       1143     ok better   6e10d714 |           -20540            -20540    0.0000 | pre_mzzv42z                      MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 280 |     9.3       2977     ok better   bdfd23a0 |            52200             52200    0.0000 | pre_n2seq36q                     MipLogLevel=2; CutLevel=0
+ 281 |   179.3     115814     ok better   3630964c |           130800            130800    0.0000 | pre_n3div36                      MipLogLevel=2; CutLevel=0
+ 282 |  1800.0    6029435   stop better    d390602 |             8105        7494.24099       7.5 | pre_n5-3                         MipLogLevel=2; CutLevel=0
+ 283 |    23.8     720473     ok better   1694c1fd |               15                15    0.0000 | pre_neos5                        MipLogLevel=2; CutLevel=0
+ 284 |     2.3          1     ok better   a6fb8257 |            -3719             -3719    0.0000 | pre_neos8                        MipLogLevel=2; CutLevel=0
+ 285 |    11.9      88409     ok better    5a88404 |      0.150002577       0.150002577    0.0000 | pre_neos17                       MipLogLevel=2; CutLevel=0
+ 286 |     0.1        541     ok     ok    7c43391 |            1e+20             1e+20        -- | pre_neos859080                   MipLogLevel=2; CutLevel=0
+ 287 |    83.0        740     ok better   cd7d6f71 |              203               203    0.0000 | pre_neos-631710                  MipLogLevel=2; CutLevel=0
+ 288 |  1800.0     679724   stop better   1191b27d |         184390.5        184357.439    0.0179 | pre_neos-662469                  MipLogLevel=2; CutLevel=0
+ 289 |     1.4          1     ok better   cf5d2ba5 |               30                30    0.0000 | pre_neos-787933                  MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 290 |     0.7          1     ok better   61b02c22 |        112.00152         112.00152    0.0000 | pre_neos-827175                  MipLogLevel=2; CutLevel=0
+ 291 |  1800.0      18397   stop better   7fd1652f |        3099.5265            0.3564     100.0 | pre_neos-848589                  MipLogLevel=2; CutLevel=0
+ 292 |     4.4        132     ok better   6587156f |             3201              3201    0.0000 | pre_neos-860300                  MipLogLevel=2; CutLevel=0
+ 293 |  1800.0      55104   stop better   f39fb618 |       113.789819        106.130605       6.7 | pre_neos-873061                  MipLogLevel=2; CutLevel=0
+ 294 |  1800.0   31784865   stop better   d542628a |            55.16             52.16       5.4 | pre_neos-911970                  MipLogLevel=2; CutLevel=0
+ 295 |    60.4       2014     ok better   a54e6aa3 |              318               318    0.0000 | pre_neos-933966                  MipLogLevel=2; CutLevel=0
+ 296 |     3.8          3     ok better   8755f7c8 |                4                 4    0.0000 | pre_neos-950242                  MipLogLevel=2; CutLevel=0
+ 297 |     8.6         38     ok better   e553d0d5 |      -237.756681       -237.756681    0.0000 | pre_neos-957323                  MipLogLevel=2; CutLevel=0
+ 298 |    21.0        159     ok better   48127091 |             -238              -238    0.0000 | pre_neos-960392                  MipLogLevel=2; CutLevel=0
+ 299 |     3.8          1     ok better   29af9be1 |              161               161    0.0000 | pre_neos-1122047                 MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 300 |     0.8          1     ok better   7ad9adaa |             -309              -309    0.0000 | pre_neos-1171448                 MipLogLevel=2; CutLevel=0
+ 301 |    98.3      17061     ok better   60df4dee |             -195              -195    0.0000 | pre_neos-1171737                 MipLogLevel=2; CutLevel=0
+ 302 |  1800.0      46430   stop better   66514490 |               49        15.2083333      69.0 | pre_neos-1354092                 MipLogLevel=2; CutLevel=0
+ 303 |     2.8        280     ok better   dfb997f7 |           -17783            -17783    0.0000 | pre_neos-1445765                 MipLogLevel=2; CutLevel=0
+ 304 |  1800.0    1414807   stop better   c8487f78 |              176        171.482759       2.6 | pre_neos-1456979                 MipLogLevel=2; CutLevel=0
+ 305 |    24.7      29853     ok better   51a17783 |               91                91    0.0000 | pre_neos-1582420                 MipLogLevel=2; CutLevel=0
+ 306 |  1800.0   33149685   stop better   8a07861e |         1.810748                 0        -- | pre_neos-2657525-crna            MipLogLevel=2; CutLevel=0
+ 307 |    23.6      10325     ok better   5bbc4e3f |           2008.2            2008.2    0.0000 | pre_neos-2746589-doon            MipLogLevel=2; CutLevel=0
+ 308 |   135.7     168687     ok better   3c904a69 |      -2.38806169       -2.38806169    0.0000 | pre_neos-2978193-inde            MipLogLevel=2; CutLevel=0
+ 309 |     2.0          1     ok better   45a4e0f0 |       -607702988        -607702988    0.0000 | pre_neos-2987310-joes            MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 310 |     1.4          1     ok better   133e3341 |                0                 0    0.0000 | pre_neos-3004026-krka            MipLogLevel=2; CutLevel=0
+ 311 |  1800.0   30235033   stop better   8c820ce2 |             1600               654      59.1 | pre_neos-3046615-murg            MipLogLevel=2; CutLevel=0
+ 312 |     1.8       4014     ok better   507d8ff2 |          6307996           6307996    0.0000 | pre_neos-3083819-nubu            MipLogLevel=2; CutLevel=0
+ 313 |     8.2         96     ok better   33c02d8a |            71320             71320    0.0000 | pre_neos-3216931-puriri          MipLogLevel=2; CutLevel=0
+ 314 |  1800.0    9003098   stop     ok   cda7fd11 |            1e+20            415.24        -- | pre_neos-3381206-awhea           MipLogLevel=2; CutLevel=0
+ 315 |  1800.0     298041   stop better   ff6d91ab |          0.06725                 0        -- | pre_neos-3402294-bobin           MipLogLevel=2; CutLevel=0
+ 316 |   639.7      37461     ok better   15104c7a |            -34.7             -34.7    0.0000 | pre_neos-3555904-turama          MipLogLevel=2; CutLevel=0
+ 317 |  1800.0   26054819   stop better   ab044c0a |        988908.86        982923.519    0.6052 | pre_neos-3627168-kasai           MipLogLevel=2; CutLevel=0
+ 318 |  1800.0     296992   stop     ok   9b4478e2 |            1e+20               119        -- | pre_neos-3988577-wolgan          MipLogLevel=2; CutLevel=0
+ 319 |  1800.0      31261   stop better    c502120 |           4.8494       0.681733333      85.9 | pre_neos-4300652-rahue           MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 320 |  1800.0    4776026   stop better   57ed36b4 |         33.38473          19.48526      41.6 | pre_neos-4387871-tavua           MipLogLevel=2; CutLevel=0
+ 321 |    22.9        119     ok better   6a66e865 |        45.370167         45.370167    0.0000 | pre_neos-4413714-turia           MipLogLevel=2; CutLevel=0
+ 322 |    53.8        844     ok better   cf9d09d3 |             61.6              61.6    0.0000 | pre_neos-4532248-waihi           MipLogLevel=2; CutLevel=0
+ 323 |  1800.0     134108   stop better   c6f499e6 |       27771.5295        26911.6416       3.1 | pre_neos-4647030-tutaki          MipLogLevel=2; CutLevel=0
+ 324 |     4.7       2095     ok better   aab2578c |       25009.6634        25009.6634    0.0000 | pre_neos-4722843-widden          MipLogLevel=2; CutLevel=0
+ 325 |     5.0       6248     ok better   a1980ef2 |        283627957         283627957    0.0000 | pre_neos-4738912-atrato          MipLogLevel=2; CutLevel=0
+ 326 |    32.9        446     ok better   ac97fd69 |       1613.03885        1613.03885    0.0000 | pre_neos-4763324-toguru          MipLogLevel=2; CutLevel=0
+ 327 |  1800.0   49292281   stop better   cd62ea88 |          2739797        1840333.63      32.8 | pre_neos-4954672-berkel          MipLogLevel=2; CutLevel=0
+ 328 |    87.5         63     ok better   466dca99 |              182               182    0.0000 | pre_neos-5052403-cygnet          MipLogLevel=2; CutLevel=0
+ 329 |  1598.6     944055     ok better    cde384e |             6260              6260    0.0000 | pre_neos-5093327-huahum          MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 330 |    74.5      89008     ok better   6f1dd82a |             3645              3645    0.0000 | pre_neos-5107597-kakapo          MipLogLevel=2; CutLevel=0
+ 331 |    79.0      22197     ok better   d55b9b6b |      0.110287132       0.110287132    0.0000 | pre_neos-5188808-nattai          MipLogLevel=2; CutLevel=0
+ 332 |   272.0      76633     ok better   b4b263cb |      0.003835496       0.003835496    0.0000 | pre_neos-5195221-niemur          MipLogLevel=2; CutLevel=0
+ 333 |     1.5          1     ok better   f79e215f |              214               214    0.0000 | pre_net12                        MipLogLevel=2; CutLevel=0
+ 334 |    74.6         39     ok better   be7ffa3d |              242               242    0.0000 | pre_netdiversion                 MipLogLevel=2; CutLevel=0
+ 335 |  1800.0    1458171   stop better   6cf55874 |              270        30.7763126      88.6 | pre_nexp-150-20-8-5              MipLogLevel=2; CutLevel=0
+ 336 |  1442.5     170742     ok better   994bb765 |                0                 0    0.0000 | pre_ns1116954                    MipLogLevel=2; CutLevel=0
+ 337 |     2.9        514     ok better   afcdf355 |                2                 2    0.0000 | pre_ns1208400                    MipLogLevel=2; CutLevel=0
+ 338 |   121.5         51     ok better   ef1255cc |      -1524.33333       -1524.33333    0.0000 | pre_ns1644855                    MipLogLevel=2; CutLevel=0
+ 339 |    80.3        244     ok better   e945457f |      -549.214385       -549.214385    0.0000 | pre_ns1760995                    MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 340 |     7.0      11227     ok better   ca01c6ae |            20622             20622    0.0000 | pre_ns1830653                    MipLogLevel=2; CutLevel=0
+ 341 |    41.4       7995     ok better   e49208d2 |                0                 0    0.0000 | pre_ns1952667                    MipLogLevel=2; CutLevel=0
+ 342 |     3.3       5156     ok better   43dda5ee |            53905             53905    0.0000 | pre_nu25-pr12                    MipLogLevel=2; CutLevel=0
+ 343 |    84.5      19288     ok better   8002713a |               58                58    0.0000 | pre_nursesched-sprint02          MipLogLevel=2; CutLevel=0
+ 344 |     1.9         24     ok better   c36cb9d0 |            16862             16862    0.0000 | pre_nw04                         MipLogLevel=2; CutLevel=0
+ 345 |   624.3    5020651     ok better   f1da17e3 |            15078             15078    0.0000 | pre_p200x1188c                   MipLogLevel=2; CutLevel=0
+ 346 |     2.9         63     ok better   290164c3 |                1                 1    0.0000 | pre_peg-solitaire-a3             MipLogLevel=2; CutLevel=0
+ 347 |  1800.0   30694841   stop better   a9bbea92 |       -14071.735         -15756.62      10.7 | pre_pg5_34                       MipLogLevel=2; CutLevel=0
+ 348 |  1800.0   35148953   stop better   2dddb3d4 |      -6928.12014       -10842.4281      36.1 | pre_pg                           MipLogLevel=2; CutLevel=0
+ 349 |  1800.0      12628   stop better   7bc1b2f0 |       2704801.66        2605467.68       3.7 | pre_physiciansched3-3            MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 350 |     1.2         57     ok better   dc7e0e42 |            49324             49324    0.0000 | pre_physiciansched6-2            MipLogLevel=2; CutLevel=0
+ 351 |     3.2          1     ok better   e632f4ae |           125055            125055    0.0000 | pre_piperout-08                  MipLogLevel=2; CutLevel=0
+ 352 |     5.1          1     ok better   bb0af971 |             8124              8124    0.0000 | pre_piperout-27                  MipLogLevel=2; CutLevel=0
+ 353 |     6.0     189180     ok better   57b1e5ac |               11                11    0.0000 | pre_pk1                          MipLogLevel=2; CutLevel=0
+ 354 |  1800.0     458416   stop better   9205f4de |             1749        1740.59631    0.4805 | pre_proteindesign122trx11p8      MipLogLevel=2; CutLevel=0
+ 355 |     3.2          5     ok better   d0ace8f6 |              340               340    0.0000 | pre_qap10                        MipLogLevel=2; CutLevel=0
+ 356 |  1800.0    5537834   stop better   9a75def7 |            17567           17564.5    0.0142 | pre_radiationm18-12-05           MipLogLevel=2; CutLevel=0
+ 357 |   248.7        525     ok better   49b6e8f0 |      -70.5699643       -70.5699643    0.0000 | pre_rail01                       MipLogLevel=2; CutLevel=0
+ 358 |  1800.0        191   stop better   75df5d6b |      -189.172121       -204.514005       7.5 | pre_rail02                       MipLogLevel=2; CutLevel=0
+ 359 |    37.2       1370     ok better   76e40f4e |              174               174    0.0000 | pre_rail507                      MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 360 |  1224.2    7785722     ok better   9c51795d |       3711.99999        3711.99999    0.0000 | pre_ran14x18-disj-8              MipLogLevel=2; CutLevel=0
+ 361 |    69.8      45070     ok better   a83875ca |       165395.275        165395.275    0.0000 | pre_rd-rplusc-21                 MipLogLevel=2; CutLevel=0
+ 362 |   677.7    2540850     ok better   69eab5a4 |      -36800603.2       -36800603.2    0.0000 | pre_reblock115                   MipLogLevel=2; CutLevel=0
+ 363 |     8.1       1731     ok better   e13999a7 |              423               423    0.0000 | pre_rmatr100-p10                 MipLogLevel=2; CutLevel=0
+ 364 |    68.0     175964     ok better   9f4778f1 |         -6020203          -6020203    0.0000 | pre_rocI-4-11                    MipLogLevel=2; CutLevel=0
+ 365 |   182.1     647759     ok better   1ed1f89b |            11460             11460    0.0000 | pre_rococoC10-001000             MipLogLevel=2; CutLevel=0
+ 366 |  1717.7     672758     ok better   cfb6e0ad |      -63.2084921       -63.2084921    0.0000 | pre_roi2alpha3n4                 MipLogLevel=2; CutLevel=0
+ 367 |  1800.0     205468   stop better   5d2b2914 |      -41.9353982        -80.642296      48.0 | pre_roi5alpha10n8                MipLogLevel=2; CutLevel=0
+ 368 |  1800.0    6279035   stop better   c7b15048 |            12954        12220.5748       5.7 | pre_roll3000                     MipLogLevel=2; CutLevel=0
+ 369 |    71.6        319     ok better   e8607ef1 |     -0.171780483      -0.171780483    0.0000 | pre_s250r10                      MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 370 |    93.7       3047     ok better   32f3becd |              -19               -19    0.0000 | pre_satellites2-40               MipLogLevel=2; CutLevel=0
+ 371 |   143.4       3902     ok better    d417cea |              -19               -19    0.0000 | pre_satellites2-60-fs            MipLogLevel=2; CutLevel=0
+ 372 |  1800.0      38172   stop better   e1ec0585 |           3220.7            2290.8      28.9 | pre_savsched1                    MipLogLevel=2; CutLevel=0
+ 373 |  1800.0    1837436   stop better   71a5f8a3 |      -230.989162       -231.056552    0.0292 | pre_sct2                         MipLogLevel=2; CutLevel=0
+ 374 |    23.6       4264     ok better   bc2575cb |       410.763701        410.763701    0.0000 | pre_seymour1                     MipLogLevel=2; CutLevel=0
+ 375 |  1800.0     717403   stop better   2a84f389 |              424        416.282931       1.8 | pre_seymour                      MipLogLevel=2; CutLevel=0
+ 376 |  1800.0     157915   stop better   e1ed19ec |        8130692.7        8124419.58    0.0772 | pre_sing44                       MipLogLevel=2; CutLevel=0
+ 377 |  1800.0     165756   stop better   5aae003c |       7753678.54        7745471.77    0.1058 | pre_sing326                      MipLogLevel=2; CutLevel=0
+ 378 |  1800.0     670901   stop better   7010ae60 |        661288711         656589078    0.7107 | pre_sp97ar                       MipLogLevel=2; CutLevel=0
+ 379 |  1800.0    1101021   stop better    6e7f438 |        529740623         528412552    0.2507 | pre_sp98ar                       MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 380 |  1800.0   46878198   stop better    74936d6 |               69        62.0769383      10.0 | pre_sp150x300d                   MipLogLevel=2; CutLevel=0
+ 381 |    62.1         10     ok better   92db2330 |             -394              -394    0.0000 | pre_splice1k1                    MipLogLevel=2; CutLevel=0
+ 382 |  1667.2       3884     ok better   9f2639de |               15                15    0.0000 | pre_square41                     MipLogLevel=2; CutLevel=0
+ 383 |   169.1       7530     ok better   ac7ab4e9 |       51906.4774        51906.4774    0.0000 | pre_supportcase6                 MipLogLevel=2; CutLevel=0
+ 384 |     5.9       1122     ok better   13b22876 |      -1132.22317       -1132.22317    0.0000 | pre_supportcase7                 MipLogLevel=2; CutLevel=0
+ 385 |     0.9          7     ok better    ad012b8 |               48                48    0.0000 | pre_supportcase18                MipLogLevel=2; CutLevel=0
+ 386 |  1800.0   14349658   stop better   fc984ea0 |       1747.03303        1559.59452      10.7 | pre_supportcase26                MipLogLevel=2; CutLevel=0
+ 387 |    22.8      21219     ok better   39807569 |             -345              -345    0.0000 | pre_supportcase33                MipLogLevel=2; CutLevel=0
+ 388 |   266.3     150452     ok better   a06083d5 |       24256.3123        24256.3123    0.0000 | pre_supportcase40                MipLogLevel=2; CutLevel=0
+ 389 |  1257.8     408883     ok better   c7ee5c8c |       7.75863072        7.75863072    0.0000 | pre_supportcase42                MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 390 |     7.8       5793     ok better   b8858d74 |       379.071296        379.071296    0.0000 | pre_swath1                       MipLogLevel=2; CutLevel=0
+ 391 |    18.4      24140     ok better   7445a34d |       397.761344        397.761344    0.0000 | pre_swath3                       MipLogLevel=2; CutLevel=0
+ 392 |    77.8        205     ok better   152764be |       24.1631944        24.1631944    0.0000 | pre_tbfp-network                 MipLogLevel=2; CutLevel=0
+ 393 |  1800.0     105820   stop better   e30e82f6 |            44467        4449.95918      90.0 | pre_thor50dday                   MipLogLevel=2; CutLevel=0
+ 394 |   416.5    6124677     ok better   ccf7bb81 |           764772            764772    0.0000 | pre_timtab1                      MipLogLevel=2; CutLevel=0
+ 395 |  1800.0   44152023   stop better   596c6b17 |           146202        37879.6094      74.1 | pre_tr12-30                      MipLogLevel=2; CutLevel=0
+ 396 |  1800.0   10227181   stop better   d16916f3 |            72920                 1     100.0 | pre_traininstance2               MipLogLevel=2; CutLevel=0
+ 397 |    28.8     424314     ok better   ae4b0ef4 |            28290             28290    0.0000 | pre_traininstance6               MipLogLevel=2; CutLevel=0
+ 398 |   326.6      43799     ok better   f38ac257 |          5189487           5189487    0.0000 | pre_trento1                      MipLogLevel=2; CutLevel=0
+ 399 |    11.7          1     ok better   4d020f04 |          22.8681           22.8681    0.0000 | pre_triptim1                     MipLogLevel=2; CutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 400 |  1800.0     659486   stop better   41499acd |       11507.4051        11507.3607    0.0004 | pre_uccase12                     MipLogLevel=2; CutLevel=0
+ 401 |  1800.0    3541338   stop better   55e680f1 |              315             284.5       9.7 | pre_uct-subprob                  MipLogLevel=2; CutLevel=0
+ 402 |  1800.0     423508   stop better   64e36930 |       19635558.2        19624331.9    0.0572 | pre_unitcal_7                    MipLogLevel=2; CutLevel=0
+ 403 |   184.3     318667     ok better   f4c6e4d6 |         -149.375          -149.375    0.0000 | pre_var-smallemery-m6j6          MipLogLevel=2; CutLevel=0
+ 404 |     2.7        293     ok better   4783f6b5 |              302               302    0.0000 | pre_30n20b8                      MipLogLevel=2; RootCutLevel=0
+ 405 |  1800.0   13450003   stop better   52069fad |       3338.47999         3110.8736       6.8 | pre_50v-10                       MipLogLevel=2; RootCutLevel=0
+ 406 |  1800.0     249135   stop better   861460f2 |                1                 0        -- | pre_academictimetablesmall       MipLogLevel=2; RootCutLevel=0
+ 407 |     4.7        635     ok better   b7eee2d9 |            26374             26374    0.0000 | pre_air05                        MipLogLevel=2; RootCutLevel=0
+ 408 |     5.5         15     ok better   bb8d991e |               -3                -3    0.0000 | pre_app1-1                       MipLogLevel=2; RootCutLevel=0
+ 409 |    65.6         62     ok better    5c37437 |              -41               -41    0.0000 | pre_app1-2                       MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 410 |   381.5      20270     ok better    94aa77c |       90.0098786        90.0098786    0.0000 | pre_atlanta-ip                   MipLogLevel=2; RootCutLevel=0
+ 411 |  1800.0    4031994   stop better   9788c464 |         24544.25        15787.9097      35.7 | pre_b1c1s1                       MipLogLevel=2; RootCutLevel=0
+ 412 |  1800.0   16222266   stop better   d413bdbd |              770        367.963415      52.2 | pre_beasleyC3                    MipLogLevel=2; RootCutLevel=0
+ 413 |   169.3    1413316     ok better   acda6107 |       6742.20002        6742.20002    0.0000 | pre_binkar10_1                   MipLogLevel=2; RootCutLevel=0
+ 414 |  1800.0     860026   stop better   cfafb2ef |       6257.01991        6120.67399       2.2 | pre_blp-ar98                     MipLogLevel=2; RootCutLevel=0
+ 415 |  1348.8    1067239     ok better   e924bbaf |       4491.44758        4491.44758    0.0000 | pre_blp-ic98                     MipLogLevel=2; RootCutLevel=0
+ 416 |     2.2        415     ok better   fbd4711e |                1                 1    0.0000 | pre_bnatt400                     MipLogLevel=2; RootCutLevel=0
+ 417 |     7.8       2080     ok     ok   d2352feb |            1e+20             1e+20        -- | pre_bnatt500                     MipLogLevel=2; RootCutLevel=0
+ 418 |   796.8      42917     ok better   4de9fccb |               24                24    0.0000 | pre_brazil3                      MipLogLevel=2; RootCutLevel=0
+ 419 |  1800.0     396988   stop better   1799b427 |       33285.0416        33283.8417    0.0036 | pre_buildingenergy               MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 420 |     0.8          1     ok better   bde5a703 |                0                 0    0.0000 | pre_cbs-cta                      MipLogLevel=2; RootCutLevel=0
+ 421 |     0.1          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex512-7          MipLogLevel=2; RootCutLevel=0
+ 422 |     0.7          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex1024-7         MipLogLevel=2; RootCutLevel=0
+ 423 |   892.2     136494     ok better   1ed747a8 |       55789389.9        55789389.9    0.0000 | pre_cmflsp50-24-8-8              MipLogLevel=2; RootCutLevel=0
+ 424 |  1800.0    1151475   stop better   aac97970 |              386               250      35.2 | pre_CMS750_4                     MipLogLevel=2; RootCutLevel=0
+ 425 |  1800.0     917787   stop better   1267f8d1 |       2642948.87        2544846.06       3.7 | pre_co-100                       MipLogLevel=2; RootCutLevel=0
+ 426 |    16.1         94     ok better   f16fd615 |              -12               -12    0.0000 | pre_cod105                       MipLogLevel=2; RootCutLevel=0
+ 427 |     2.2          1     ok better   45dcf11c |                6                 6    0.0000 | pre_comp07-2idx                  MipLogLevel=2; RootCutLevel=0
+ 428 |  1800.0    6366776   stop better    b21502b |       25148940.6        24247467.6       3.6 | pre_cost266-UUE                  MipLogLevel=2; RootCutLevel=0
+ 429 |   808.6        703     ok better   8378b809 |                0                 0    0.0000 | pre_cryptanalysiskb128n5obj16    MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 430 |   625.6    3195620     ok better   fb0bafb7 |              351               351    0.0000 | pre_csched007                    MipLogLevel=2; RootCutLevel=0
+ 431 |     8.0      31229     ok better   62c52962 |              173               173    0.0000 | pre_csched008                    MipLogLevel=2; RootCutLevel=0
+ 432 |    16.0         21     ok better   33ee9299 |       576.344633        576.344633    0.0000 | pre_dano3_3                      MipLogLevel=2; RootCutLevel=0
+ 433 |    70.0        999     ok better   b7fa7c96 |       576.924916        576.924916    0.0000 | pre_dano3_5                      MipLogLevel=2; RootCutLevel=0
+ 434 |     2.1        187     ok better   6bf6f50d |             -160              -160    0.0000 | pre_decomp2                      MipLogLevel=2; RootCutLevel=0
+ 435 |   123.9     191875     ok better   adaa93f7 |       101282.647        101282.647    0.0000 | pre_drayage-25-23                MipLogLevel=2; RootCutLevel=0
+ 436 |     0.4          1     ok better   6c4ae80f |       103333.874        103333.874    0.0000 | pre_drayage-100-23               MipLogLevel=2; RootCutLevel=0
+ 437 |    14.1       3434     ok better   c6c540bf |       934.007916        934.007916    0.0000 | pre_eil33-2                      MipLogLevel=2; RootCutLevel=0
+ 438 |     0.1          1     ok better   c2a21fcc |               37                37    0.0000 | pre_enlight_hard                 MipLogLevel=2; RootCutLevel=0
+ 439 |     0.1          0     ok better   207d27bc |               81                81    0.0000 | pre_ex9                          MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 440 |     0.1          0     ok better   207d27bc |              100               100    0.0000 | pre_ex10                         MipLogLevel=2; RootCutLevel=0
+ 441 |  1800.0   42800057   stop better    ad381f2 |            70503        46784.1744      33.6 | pre_exp-1-500-5-5                MipLogLevel=2; RootCutLevel=0
+ 442 |    29.5       1204     ok better   31d2ddd5 |              174               174    0.0000 | pre_fast0507                     MipLogLevel=2; RootCutLevel=0
+ 443 |    43.6     184516     ok better   878c3f4e |              230               230    0.0000 | pre_fastxgemm-n2r6s0t2           MipLogLevel=2; RootCutLevel=0
+ 444 |     6.3      32511     ok     ok   d837da06 |            1e+20             1e+20        -- | pre_fhnw-binpack4-4              MipLogLevel=2; RootCutLevel=0
+ 445 |     0.4          1     ok better   65c27aec |                0                 0    0.0000 | pre_fhnw-binpack4-48             MipLogLevel=2; RootCutLevel=0
+ 446 |     2.0          1     ok better   4e550faa |              138               138    0.0000 | pre_fiball                       MipLogLevel=2; RootCutLevel=0
+ 447 |   124.5    3743306     ok better   634b08fe |      -4783.73339       -4783.73339    0.0000 | pre_gen-ip002                    MipLogLevel=2; RootCutLevel=0
+ 448 |     6.0      65681     ok better   d874a9cf |       6840.96564        6840.96564    0.0000 | pre_gen-ip054                    MipLogLevel=2; RootCutLevel=0
+ 449 |    32.5          1     ok better   4d7ce034 |                1                 1    0.0000 | pre_gfd-schedulen180f7d50m30k18  MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 450 |    37.3     675167     ok better   adfe36c7 |    1.2000126e+09     1.2000126e+09    0.0000 | pre_glass4                       MipLogLevel=2; RootCutLevel=0
+ 451 |   629.5     254294     ok better   666673bb |               23                23    0.0000 | pre_glass-sc                     MipLogLevel=2; RootCutLevel=0
+ 452 |  1800.0   32368570   stop better   92bae6ef |      -2406163.37        -2406856.6    0.0288 | pre_gmu-35-40                    MipLogLevel=2; RootCutLevel=0
+ 453 |  1800.0   29840698   stop better   7963def7 |       -2607755.6       -2608059.85    0.0117 | pre_gmu-35-50                    MipLogLevel=2; RootCutLevel=0
+ 454 |  1790.2   12284694     ok better   fb1e543c |               -9                -9    0.0000 | pre_graph20-20-1rand             MipLogLevel=2; RootCutLevel=0
+ 455 |    53.6     551380     ok better   a5ca0402 |            19686             19686    0.0000 | pre_graphdraw-domain             MipLogLevel=2; RootCutLevel=0
+ 456 |  1800.0    3110137   stop better    4bbbad6 |       6394.50162        5813.63455       9.1 | pre_h80x6320d                    MipLogLevel=2; RootCutLevel=0
+ 457 |     2.7          1     ok better   b8249fda |            -2851             -2851    0.0000 | pre_hypothyroid-k1               MipLogLevel=2; RootCutLevel=0
+ 458 |  1800.0   17254340   stop better   5390cfb4 |             3942              3913    0.7357 | pre_ic97_potential               MipLogLevel=2; RootCutLevel=0
+ 459 |   326.4    1230777     ok better   462e2b71 |             6375              6375    0.0000 | pre_icir97_tension               MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 460 |     2.0        139     ok better   7cac044c |       12159.4928        12159.4928    0.0000 | pre_irp                          MipLogLevel=2; RootCutLevel=0
+ 461 |    16.6       2726     ok better   682d1b46 |       204.081749        204.081749    0.0000 | pre_istanbul-no-cutoff           MipLogLevel=2; RootCutLevel=0
+ 462 |    12.8          1     ok better   70e3317a |            -3288             -3288    0.0000 | pre_k1mushroom                   MipLogLevel=2; RootCutLevel=0
+ 463 |    38.0      37149     ok better   fc2885eb |               24                24    0.0000 | pre_lectsched-5-obj              MipLogLevel=2; RootCutLevel=0
+ 464 |  1800.0    1829115   stop better   28f5a66a |        414096860         397134070       4.1 | pre_leo1                         MipLogLevel=2; RootCutLevel=0
+ 465 |  1800.0    1146107   stop better   455d4be6 |        419187856         396623207       5.4 | pre_leo2                         MipLogLevel=2; RootCutLevel=0
+ 466 |  1800.0   16396922   stop better   159981b5 |          2539932        443673.449      82.5 | pre_lotsize                      MipLogLevel=2; RootCutLevel=0
+ 467 |   276.5    8131666     ok better   2a1a4c07 |           0.0268            0.0268    0.0000 | pre_mad                          MipLogLevel=2; RootCutLevel=0
+ 468 |    43.8       1599     ok better   ce28e8e0 |             -495              -495    0.0000 | pre_map10                        MipLogLevel=2; RootCutLevel=0
+ 469 |   101.9       3110     ok better   66984803 |             -111              -111    0.0000 | pre_map16715-04                  MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 470 |   114.7    1763396     ok better   f18c1226 |                1                 1    0.0000 | pre_markshare2                   MipLogLevel=2; RootCutLevel=0
+ 471 |     0.6       3460     ok better   52a996f6 |                1                 1    0.0000 | pre_markshare_4_0                MipLogLevel=2; RootCutLevel=0
+ 472 |    52.9    1503791     ok better   472503d4 |       11801.1857        11801.1857    0.0000 | pre_mas74                        MipLogLevel=2; RootCutLevel=0
+ 473 |     3.6     108358     ok better   2b1e0625 |       40005.0541        40005.0541    0.0000 | pre_mas76                        MipLogLevel=2; RootCutLevel=0
+ 474 |  1800.0   10867258   stop better   47177fe8 |            12090        2174.89151      82.0 | pre_mc11                         MipLogLevel=2; RootCutLevel=0
+ 475 |    17.3      23110     ok better   d288e826 |           211913            211913    0.0000 | pre_mcsched                      MipLogLevel=2; RootCutLevel=0
+ 476 |     3.0     131808     ok better   5a26a481 |           -52301            -52301    0.0000 | pre_mik-250-20-75-4              MipLogLevel=2; RootCutLevel=0
+ 477 |  1800.0    5954115   stop better   1ef405dd |       326481.143        283900.114      13.0 | pre_milo-v12-6-r2-40-1           MipLogLevel=2; RootCutLevel=0
+ 478 |  1800.0     198252   stop better   7a4b8e40 |       109146.596        103684.353       5.0 | pre_momentum1                    MipLogLevel=2; RootCutLevel=0
+ 479 |    63.3      16237     ok better   a1cb03df |      0.055333761       0.055333761    0.0000 | pre_mushroom-best                MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 480 |    44.7      13292     ok better    d4daad6 |           -21718            -21718    0.0000 | pre_mzzv11                       MipLogLevel=2; RootCutLevel=0
+ 481 |    12.0       1143     ok better   6e10d714 |           -20540            -20540    0.0000 | pre_mzzv42z                      MipLogLevel=2; RootCutLevel=0
+ 482 |     9.5       2977     ok better   bdfd23a0 |            52200             52200    0.0000 | pre_n2seq36q                     MipLogLevel=2; RootCutLevel=0
+ 483 |   179.2     115814     ok better   3630964c |           130800            130800    0.0000 | pre_n3div36                      MipLogLevel=2; RootCutLevel=0
+ 484 |  1800.0    5788315   stop better   be5f6ab2 |             8105        7466.90702       7.9 | pre_n5-3                         MipLogLevel=2; RootCutLevel=0
+ 485 |    23.6     720473     ok better   1694c1fd |               15                15    0.0000 | pre_neos5                        MipLogLevel=2; RootCutLevel=0
+ 486 |     2.2          1     ok better   a6fb8257 |            -3719             -3719    0.0000 | pre_neos8                        MipLogLevel=2; RootCutLevel=0
+ 487 |    11.0      88409     ok better    5a88404 |      0.150002577       0.150002577    0.0000 | pre_neos17                       MipLogLevel=2; RootCutLevel=0
+ 488 |     0.1        541     ok     ok    7c43391 |            1e+20             1e+20        -- | pre_neos859080                   MipLogLevel=2; RootCutLevel=0
+ 489 |    88.6        740     ok better   cd7d6f71 |              203               203    0.0000 | pre_neos-631710                  MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 490 |  1800.0     673836   stop better   761060dd |         184390.5        184357.396    0.0180 | pre_neos-662469                  MipLogLevel=2; RootCutLevel=0
+ 491 |     1.3          1     ok better   cf5d2ba5 |               30                30    0.0000 | pre_neos-787933                  MipLogLevel=2; RootCutLevel=0
+ 492 |     0.7          1     ok better   61b02c22 |        112.00152         112.00152    0.0000 | pre_neos-827175                  MipLogLevel=2; RootCutLevel=0
+ 493 |  1800.0      33021   stop better   b90be2c3 |         3244.644            0.4585     100.0 | pre_neos-848589                  MipLogLevel=2; RootCutLevel=0
+ 494 |     4.3        132     ok better   6587156f |             3201              3201    0.0000 | pre_neos-860300                  MipLogLevel=2; RootCutLevel=0
+ 495 |  1800.0      54361   stop better   5e070458 |       114.336252        106.148176       7.2 | pre_neos-873061                  MipLogLevel=2; RootCutLevel=0
+ 496 |  1800.0   36527809   stop better    33f789c |            55.16             52.16       5.4 | pre_neos-911970                  MipLogLevel=2; RootCutLevel=0
+ 497 |    59.2       2014     ok better   a54e6aa3 |              318               318    0.0000 | pre_neos-933966                  MipLogLevel=2; RootCutLevel=0
+ 498 |     3.9          1     ok better   c7577d5d |                4                 4    0.0000 | pre_neos-950242                  MipLogLevel=2; RootCutLevel=0
+ 499 |     8.4         38     ok better   e553d0d5 |      -237.756681       -237.756681    0.0000 | pre_neos-957323                  MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 500 |    21.1        159     ok better   48127091 |             -238              -238    0.0000 | pre_neos-960392                  MipLogLevel=2; RootCutLevel=0
+ 501 |     3.8          1     ok better   29af9be1 |              161               161    0.0000 | pre_neos-1122047                 MipLogLevel=2; RootCutLevel=0
+ 502 |     0.8          1     ok better   7ad9adaa |             -309              -309    0.0000 | pre_neos-1171448                 MipLogLevel=2; RootCutLevel=0
+ 503 |   100.0      17061     ok better   60df4dee |             -195              -195    0.0000 | pre_neos-1171737                 MipLogLevel=2; RootCutLevel=0
+ 504 |  1800.0      46110   stop better   59decc98 |               49        15.2083333      69.0 | pre_neos-1354092                 MipLogLevel=2; RootCutLevel=0
+ 505 |     2.7        280     ok better   dfb997f7 |           -17783            -17783    0.0000 | pre_neos-1445765                 MipLogLevel=2; RootCutLevel=0
+ 506 |  1800.0    1381847   stop better   68d73a3f |              176        171.333333       2.7 | pre_neos-1456979                 MipLogLevel=2; RootCutLevel=0
+ 507 |    24.6      29853     ok better   51a17783 |               91                91    0.0000 | pre_neos-1582420                 MipLogLevel=2; RootCutLevel=0
+ 508 |  1800.0   33130933   stop better   f7423b16 |         1.810748                 0        -- | pre_neos-2657525-crna            MipLogLevel=2; RootCutLevel=0
+ 509 |    23.7      10325     ok better   5bbc4e3f |           2008.2            2008.2    0.0000 | pre_neos-2746589-doon            MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 510 |   137.4     168687     ok better   3c904a69 |      -2.38806169       -2.38806169    0.0000 | pre_neos-2978193-inde            MipLogLevel=2; RootCutLevel=0
+ 511 |     2.0          1     ok better   45a4e0f0 |       -607702988        -607702988    0.0000 | pre_neos-2987310-joes            MipLogLevel=2; RootCutLevel=0
+ 512 |     1.3          1     ok better   133e3341 |                0                 0    0.0000 | pre_neos-3004026-krka            MipLogLevel=2; RootCutLevel=0
+ 513 |  1800.0   27284857   stop better   44c7daf6 |             1600               654      59.1 | pre_neos-3046615-murg            MipLogLevel=2; RootCutLevel=0
+ 514 |     1.7       3844     ok better   118b273e |          6307996           6307996    0.0000 | pre_neos-3083819-nubu            MipLogLevel=2; RootCutLevel=0
+ 515 |     7.9         96     ok better   33c02d8a |            71320             71320    0.0000 | pre_neos-3216931-puriri          MipLogLevel=2; RootCutLevel=0
+ 516 |  1800.0    9245210   stop     ok   b9b75a3c |            1e+20            415.24        -- | pre_neos-3381206-awhea           MipLogLevel=2; RootCutLevel=0
+ 517 |  1800.0     299656   stop better   17bcd713 |          0.06725                 0        -- | pre_neos-3402294-bobin           MipLogLevel=2; RootCutLevel=0
+ 518 |   636.7      37461     ok better   15104c7a |            -34.7             -34.7    0.0000 | pre_neos-3555904-turama          MipLogLevel=2; RootCutLevel=0
+ 519 |  1800.0   20884931   stop better   ea759e1c |        989070.48        982881.094    0.6258 | pre_neos-3627168-kasai           MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 520 |  1800.0     296192   stop     ok   9f65ccfe |            1e+20               119        -- | pre_neos-3988577-wolgan          MipLogLevel=2; RootCutLevel=0
+ 521 |  1800.0      30845   stop better    e4cacc4 |           4.8494       0.676666667      86.0 | pre_neos-4300652-rahue           MipLogLevel=2; RootCutLevel=0
+ 522 |  1800.0    4824314   stop better   ae284c09 |         33.38473          19.48526      41.6 | pre_neos-4387871-tavua           MipLogLevel=2; RootCutLevel=0
+ 523 |    21.3          8     ok better    afc7461 |        45.370167         45.370167    0.0000 | pre_neos-4413714-turia           MipLogLevel=2; RootCutLevel=0
+ 524 |    64.1        361     ok better   ea37866a |             61.6              61.6    0.0000 | pre_neos-4532248-waihi           MipLogLevel=2; RootCutLevel=0
+ 525 |  1800.0     135068   stop better   c21b210e |       27771.5295        26911.6416       3.1 | pre_neos-4647030-tutaki          MipLogLevel=2; RootCutLevel=0
+ 526 |     4.8       2095     ok better   aab2578c |       25009.6634        25009.6634    0.0000 | pre_neos-4722843-widden          MipLogLevel=2; RootCutLevel=0
+ 527 |     4.9       6248     ok better   a1980ef2 |        283627957         283627957    0.0000 | pre_neos-4738912-atrato          MipLogLevel=2; RootCutLevel=0
+ 528 |    33.2        446     ok better   ac97fd69 |       1613.03885        1613.03885    0.0000 | pre_neos-4763324-toguru          MipLogLevel=2; RootCutLevel=0
+ 529 |  1800.0   54325497   stop better   b8478c19 |          2739797        1844811.39      32.7 | pre_neos-4954672-berkel          MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 530 |    85.8         63     ok better   466dca99 |              182               182    0.0000 | pre_neos-5052403-cygnet          MipLogLevel=2; RootCutLevel=0
+ 531 |  1591.6     944055     ok better    cde384e |             6260              6260    0.0000 | pre_neos-5093327-huahum          MipLogLevel=2; RootCutLevel=0
+ 532 |    75.2      89008     ok better   6f1dd82a |             3645              3645    0.0000 | pre_neos-5107597-kakapo          MipLogLevel=2; RootCutLevel=0
+ 533 |    78.3      22197     ok better   d55b9b6b |      0.110287132       0.110287132    0.0000 | pre_neos-5188808-nattai          MipLogLevel=2; RootCutLevel=0
+ 534 |   274.6      76633     ok better   b4b263cb |      0.003835496       0.003835496    0.0000 | pre_neos-5195221-niemur          MipLogLevel=2; RootCutLevel=0
+ 535 |     1.6          1     ok better   f79e215f |              214               214    0.0000 | pre_net12                        MipLogLevel=2; RootCutLevel=0
+ 536 |    74.9         39     ok better   be7ffa3d |              242               242    0.0000 | pre_netdiversion                 MipLogLevel=2; RootCutLevel=0
+ 537 |  1800.0    1454331   stop better   416b3814 |              270        30.7669624      88.6 | pre_nexp-150-20-8-5              MipLogLevel=2; RootCutLevel=0
+ 538 |   668.2       7193     ok better   a1e240e7 |                0                 0    0.0000 | pre_ns1116954                    MipLogLevel=2; RootCutLevel=0
+ 539 |     2.9        514     ok better   afcdf355 |                2                 2    0.0000 | pre_ns1208400                    MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 540 |   128.3         51     ok better   ef1255cc |      -1524.33333       -1524.33333    0.0000 | pre_ns1644855                    MipLogLevel=2; RootCutLevel=0
+ 541 |    78.4        244     ok better   e945457f |      -549.214385       -549.214385    0.0000 | pre_ns1760995                    MipLogLevel=2; RootCutLevel=0
+ 542 |     6.3      10310     ok better   2dbe7643 |            20622             20622    0.0000 | pre_ns1830653                    MipLogLevel=2; RootCutLevel=0
+ 543 |    44.1       7995     ok better   e49208d2 |                0                 0    0.0000 | pre_ns1952667                    MipLogLevel=2; RootCutLevel=0
+ 544 |     3.2       5156     ok better   43dda5ee |            53905             53905    0.0000 | pre_nu25-pr12                    MipLogLevel=2; RootCutLevel=0
+ 545 |    83.5      19288     ok better   8002713a |               58                58    0.0000 | pre_nursesched-sprint02          MipLogLevel=2; RootCutLevel=0
+ 546 |     1.9         24     ok better   c36cb9d0 |            16862             16862    0.0000 | pre_nw04                         MipLogLevel=2; RootCutLevel=0
+ 547 |   643.1    5020651     ok better   f1da17e3 |            15078             15078    0.0000 | pre_p200x1188c                   MipLogLevel=2; RootCutLevel=0
+ 548 |     2.8         31     ok better   29691c17 |                1                 1    0.0000 | pre_peg-solitaire-a3             MipLogLevel=2; RootCutLevel=0
+ 549 |  1800.0   31219481   stop better   443c85d7 |       -14071.735         -15756.62      10.7 | pre_pg5_34                       MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 550 |  1800.0   35334617   stop better   a889324f |      -6928.12014       -10842.4281      36.1 | pre_pg                           MipLogLevel=2; RootCutLevel=0
+ 551 |  1800.0      10398   stop better   34b566e8 |       2626971.33        2620948.54    0.2293 | pre_physiciansched3-3            MipLogLevel=2; RootCutLevel=0
+ 552 |     1.3         57     ok better   dc7e0e42 |            49324             49324    0.0000 | pre_physiciansched6-2            MipLogLevel=2; RootCutLevel=0
+ 553 |     3.1          1     ok better   e632f4ae |           125055            125055    0.0000 | pre_piperout-08                  MipLogLevel=2; RootCutLevel=0
+ 554 |     4.9          1     ok better   bb0af971 |             8124              8124    0.0000 | pre_piperout-27                  MipLogLevel=2; RootCutLevel=0
+ 555 |    36.0     186921     ok better   6cc0a62f |               11                11    0.0000 | pre_pk1                          MipLogLevel=2; RootCutLevel=0
+ 556 |  1800.0     496979   stop better   7d6a3360 |             1748         1740.9881    0.4011 | pre_proteindesign122trx11p8      MipLogLevel=2; RootCutLevel=0
+ 557 |     3.1          5     ok better   d0ace8f6 |              340               340    0.0000 | pre_qap10                        MipLogLevel=2; RootCutLevel=0
+ 558 |   299.9     284980     ok better   8ca37d72 |            17566             17566    0.0000 | pre_radiationm18-12-05           MipLogLevel=2; RootCutLevel=0
+ 559 |   246.4        525     ok better   49b6e8f0 |      -70.5699643       -70.5699643    0.0000 | pre_rail01                       MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 560 |  1800.0        191   stop better   75df5d6b |      -189.172121       -204.514005       7.5 | pre_rail02                       MipLogLevel=2; RootCutLevel=0
+ 561 |    36.2       1370     ok better   76e40f4e |              174               174    0.0000 | pre_rail507                      MipLogLevel=2; RootCutLevel=0
+ 562 |  1134.9    7863948     ok better   dbe807d2 |       3711.99999        3711.99999    0.0000 | pre_ran14x18-disj-8              MipLogLevel=2; RootCutLevel=0
+ 563 |    70.2      45070     ok better   a83875ca |       165395.275        165395.275    0.0000 | pre_rd-rplusc-21                 MipLogLevel=2; RootCutLevel=0
+ 564 |   444.7     573656     ok better   fbc0589c |      -36800603.2       -36800603.2    0.0000 | pre_reblock115                   MipLogLevel=2; RootCutLevel=0
+ 565 |     7.9       1731     ok better   e13999a7 |              423               423    0.0000 | pre_rmatr100-p10                 MipLogLevel=2; RootCutLevel=0
+ 566 |    72.2     175964     ok better   9f4778f1 |         -6020203          -6020203    0.0000 | pre_rocI-4-11                    MipLogLevel=2; RootCutLevel=0
+ 567 |   183.9     647759     ok better   1ed1f89b |            11460             11460    0.0000 | pre_rococoC10-001000             MipLogLevel=2; RootCutLevel=0
+ 568 |  1727.7     672758     ok better   cfb6e0ad |      -63.2084921       -63.2084921    0.0000 | pre_roi2alpha3n4                 MipLogLevel=2; RootCutLevel=0
+ 569 |  1800.0     205084   stop better   5f170084 |      -41.9353982       -80.6475217      48.0 | pre_roi5alpha10n8                MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 570 |    20.8       6824     ok better   7fc53bde |            12890             12890    0.0000 | pre_roll3000                     MipLogLevel=2; RootCutLevel=0
+ 571 |    70.1        319     ok better   e8607ef1 |     -0.171780483      -0.171780483    0.0000 | pre_s250r10                      MipLogLevel=2; RootCutLevel=0
+ 572 |    95.3       3047     ok better   32f3becd |              -19               -19    0.0000 | pre_satellites2-40               MipLogLevel=2; RootCutLevel=0
+ 573 |   141.9       3902     ok better    d417cea |              -19               -19    0.0000 | pre_satellites2-60-fs            MipLogLevel=2; RootCutLevel=0
+ 574 |  1800.0      38172   stop better   e1ec0585 |           3220.7            2290.8      28.9 | pre_savsched1                    MipLogLevel=2; RootCutLevel=0
+ 575 |  1800.0    1820732   stop better   a298e8ac |      -230.989162       -231.057419    0.0295 | pre_sct2                         MipLogLevel=2; RootCutLevel=0
+ 576 |    23.6       4264     ok better   bc2575cb |       410.763701        410.763701    0.0000 | pre_seymour1                     MipLogLevel=2; RootCutLevel=0
+ 577 |  1800.0     714683   stop better   397377c5 |              424        416.277618       1.8 | pre_seymour                      MipLogLevel=2; RootCutLevel=0
+ 578 |  1800.0     158427   stop better   e3536c2c |        8130692.7         8124427.8    0.0771 | pre_sing44                       MipLogLevel=2; RootCutLevel=0
+ 579 |  1800.0     183175   stop better   2e5f7036 |       7753676.17        7745038.88    0.1114 | pre_sing326                      MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 580 |  1800.0     683573   stop better   b3ba0a91 |        661288711         656607790    0.7078 | pre_sp97ar                       MipLogLevel=2; RootCutLevel=0
+ 581 |  1800.0    1109021   stop better   efbd3d77 |        529740623         528417948    0.2497 | pre_sp98ar                       MipLogLevel=2; RootCutLevel=0
+ 582 |  1800.0   45884822   stop better   7fe08c67 |               69        62.0766103      10.0 | pre_sp150x300d                   MipLogLevel=2; RootCutLevel=0
+ 583 |    57.6          6     ok better   12d02829 |             -394              -394    0.0000 | pre_splice1k1                    MipLogLevel=2; RootCutLevel=0
+ 584 |  1684.1       3884     ok better   9f2639de |               15                15    0.0000 | pre_square41                     MipLogLevel=2; RootCutLevel=0
+ 585 |   170.8       7530     ok better   ac7ab4e9 |       51906.4774        51906.4774    0.0000 | pre_supportcase6                 MipLogLevel=2; RootCutLevel=0
+ 586 |     5.9       1122     ok better   13b22876 |      -1132.22317       -1132.22317    0.0000 | pre_supportcase7                 MipLogLevel=2; RootCutLevel=0
+ 587 |     0.8          7     ok better    ad012b8 |               48                48    0.0000 | pre_supportcase18                MipLogLevel=2; RootCutLevel=0
+ 588 |  1800.0   14572858   stop better   a4ff2cf0 |       1747.03303        1560.26051      10.7 | pre_supportcase26                MipLogLevel=2; RootCutLevel=0
+ 589 |    56.7      19056     ok better   2308bb46 |             -345              -345    0.0000 | pre_supportcase33                MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 590 |   269.6     150452     ok better   a06083d5 |       24256.3123        24256.3123    0.0000 | pre_supportcase40                MipLogLevel=2; RootCutLevel=0
+ 591 |  1244.2     408883     ok better   c7ee5c8c |       7.75863072        7.75863072    0.0000 | pre_supportcase42                MipLogLevel=2; RootCutLevel=0
+ 592 |     7.9       5793     ok better   b8858d74 |       379.071296        379.071296    0.0000 | pre_swath1                       MipLogLevel=2; RootCutLevel=0
+ 593 |    18.3      24140     ok better   7445a34d |       397.761344        397.761344    0.0000 | pre_swath3                       MipLogLevel=2; RootCutLevel=0
+ 594 |    78.1        205     ok better   152764be |       24.1631944        24.1631944    0.0000 | pre_tbfp-network                 MipLogLevel=2; RootCutLevel=0
+ 595 |  1800.0     104988   stop better   1f0989ae |            44467        4448.69388      90.0 | pre_thor50dday                   MipLogLevel=2; RootCutLevel=0
+ 596 |   388.0    6416258     ok better   b310077f |           764772            764772    0.0000 | pre_timtab1                      MipLogLevel=2; RootCutLevel=0
+ 597 |  1800.0   41973879   stop better   68ae83da |           146202        37789.1073      74.2 | pre_tr12-30                      MipLogLevel=2; RootCutLevel=0
+ 598 |  1800.0   10911995   stop better   62079285 |            72030             10797      85.0 | pre_traininstance2               MipLogLevel=2; RootCutLevel=0
+ 599 |    29.0     424314     ok better   ae4b0ef4 |            28290             28290    0.0000 | pre_traininstance6               MipLogLevel=2; RootCutLevel=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 600 |   318.6      43799     ok better   f38ac257 |          5189487           5189487    0.0000 | pre_trento1                      MipLogLevel=2; RootCutLevel=0
+ 601 |    11.1          1     ok better   4d020f04 |          22.8681           22.8681    0.0000 | pre_triptim1                     MipLogLevel=2; RootCutLevel=0
+ 602 |  1800.0     649406   stop better   7e1ed5d1 |       11507.4051        11507.3607    0.0004 | pre_uccase12                     MipLogLevel=2; RootCutLevel=0
+ 603 |  1800.0    3476890   stop better   9d902fdf |              315             284.5       9.7 | pre_uct-subprob                  MipLogLevel=2; RootCutLevel=0
+ 604 |  1800.0     440084   stop better   372fb668 |       19635558.2        19622792.1    0.0650 | pre_unitcal_7                    MipLogLevel=2; RootCutLevel=0
+ 605 |   187.3     318667     ok better   f4c6e4d6 |         -149.375          -149.375    0.0000 | pre_var-smallemery-m6j6          MipLogLevel=2; RootCutLevel=0
+ 606 |     3.2          1     ok better   c6e9d978 |              302               302    0.0000 | pre_30n20b8                      MipLogLevel=2; StrongBranching=0
+ 607 |   904.1     257316     ok better   3fd9beb0 |       3311.17998        3311.17998    0.0000 | pre_50v-10                       MipLogLevel=2; StrongBranching=0
+ 608 |    60.8          1     ok better   33fb1f72 |                0                 0    0.0000 | pre_academictimetablesmall       MipLogLevel=2; StrongBranching=0
+ 609 |     7.9       1475     ok better   b3dffc32 |            26374             26374    0.0000 | pre_air05                        MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 610 |     6.4        135     ok better   bb38461d |               -3                -3    0.0000 | pre_app1-1                       MipLogLevel=2; StrongBranching=0
+ 611 |   631.4      18003     ok better   f2ab3cac |              -41               -41    0.0000 | pre_app1-2                       MipLogLevel=2; StrongBranching=0
+ 612 |   582.1      21389     ok better   acdf085a |       90.0098796        90.0098796    0.0000 | pre_atlanta-ip                   MipLogLevel=2; StrongBranching=0
+ 613 |  1800.0     175548   stop better   3a8b39a2 |         24544.25        23693.5572       3.5 | pre_b1c1s1                       MipLogLevel=2; StrongBranching=0
+ 614 |     1.1          1     ok better   8f755dba |              754               754    0.0000 | pre_beasleyC3                    MipLogLevel=2; StrongBranching=0
+ 615 |     3.6       4016     ok better   86b77cc0 |       6742.20002        6742.20002    0.0000 | pre_binkar10_1                   MipLogLevel=2; StrongBranching=0
+ 616 |   203.4      20764     ok better   a9c018e4 |       6205.21471        6205.21471    0.0000 | pre_blp-ar98                     MipLogLevel=2; StrongBranching=0
+ 617 |   114.9      11195     ok better   72e4a944 |       4491.44758        4491.44758    0.0000 | pre_blp-ic98                     MipLogLevel=2; StrongBranching=0
+ 618 |     2.5          1     ok better   39d70c4d |                1                 1    0.0000 | pre_bnatt400                     MipLogLevel=2; StrongBranching=0
+ 619 |     7.6         31     ok     ok   b8023225 |            1e+20             1e+20        -- | pre_bnatt500                     MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 620 |    13.4          1     ok better    255cc76 |               24                24    0.0000 | pre_brazil3                      MipLogLevel=2; StrongBranching=0
+ 621 |   366.7       9126     ok better   fa2efd03 |       33283.8532        33283.8532    0.0000 | pre_buildingenergy               MipLogLevel=2; StrongBranching=0
+ 622 |     0.9          1     ok better   bde5a703 |                0                 0    0.0000 | pre_cbs-cta                      MipLogLevel=2; StrongBranching=0
+ 623 |     0.1          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex512-7          MipLogLevel=2; StrongBranching=0
+ 624 |     0.7          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex1024-7         MipLogLevel=2; StrongBranching=0
+ 625 |  1800.0     211836   stop better   cb047218 |       55789389.9        55637290.9    0.2726 | pre_cmflsp50-24-8-8              MipLogLevel=2; StrongBranching=0
+ 626 |    67.0      22001     ok better    519dd78 |              252               252    0.0000 | pre_CMS750_4                     MipLogLevel=2; StrongBranching=0
+ 627 |   751.4      14911     ok better   80cf897a |       2639942.06        2639942.06    0.0000 | pre_co-100                       MipLogLevel=2; StrongBranching=0
+ 628 |    25.0        653     ok better   123286c0 |              -12               -12    0.0000 | pre_cod105                       MipLogLevel=2; StrongBranching=0
+ 629 |     2.4          1     ok better   45dcf11c |                6                 6    0.0000 | pre_comp07-2idx                  MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 630 |   688.0     224470     ok better   979a9f57 |       25148940.6        25148940.6    0.0000 | pre_cost266-UUE                  MipLogLevel=2; StrongBranching=0
+ 631 |  1115.6        111     ok better   809612cb |                0                 0    0.0000 | pre_cryptanalysiskb128n5obj16    MipLogLevel=2; StrongBranching=0
+ 632 |   417.5     111588     ok better   8b66ef4d |              351               351    0.0000 | pre_csched007                    MipLogLevel=2; StrongBranching=0
+ 633 |    29.0      46333     ok better   d5aa9185 |              173               173    0.0000 | pre_csched008                    MipLogLevel=2; StrongBranching=0
+ 634 |    19.6         19     ok better   f3e31c65 |       576.344633        576.344633    0.0000 | pre_dano3_3                      MipLogLevel=2; StrongBranching=0
+ 635 |    39.3        379     ok better   32fa3306 |       576.924916        576.924916    0.0000 | pre_dano3_5                      MipLogLevel=2; StrongBranching=0
+ 636 |     1.7          1     ok better   2b107123 |             -160              -160    0.0000 | pre_decomp2                      MipLogLevel=2; StrongBranching=0
+ 637 |     1.0          2     ok better   6d6b0424 |       101282.647        101282.647    0.0000 | pre_drayage-25-23                MipLogLevel=2; StrongBranching=0
+ 638 |     0.3          1     ok better   6c4ae80f |       103333.874        103333.874    0.0000 | pre_drayage-100-23               MipLogLevel=2; StrongBranching=0
+ 639 |    11.8      10798     ok better   621e72d9 |       934.007916        934.007916    0.0000 | pre_eil33-2                      MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 640 |     0.1          1     ok better   c2a21fcc |               37                37    0.0000 | pre_enlight_hard                 MipLogLevel=2; StrongBranching=0
+ 641 |     0.1          0     ok better   207d27bc |               81                81    0.0000 | pre_ex9                          MipLogLevel=2; StrongBranching=0
+ 642 |     0.1          0     ok better   207d27bc |              100               100    0.0000 | pre_ex10                         MipLogLevel=2; StrongBranching=0
+ 643 |     1.0          2     ok better   aebc532d |            65887             65887    0.0000 | pre_exp-1-500-5-5                MipLogLevel=2; StrongBranching=0
+ 644 |    49.1       5665     ok better    f6af6fc |              174               174    0.0000 | pre_fast0507                     MipLogLevel=2; StrongBranching=0
+ 645 |    46.0     168329     ok better   b4626a16 |              230               230    0.0000 | pre_fastxgemm-n2r6s0t2           MipLogLevel=2; StrongBranching=0
+ 646 |     5.1      19581     ok     ok   5ba18383 |            1e+20             1e+20        -- | pre_fhnw-binpack4-4              MipLogLevel=2; StrongBranching=0
+ 647 |     0.4          1     ok better   65c27aec |                0                 0    0.0000 | pre_fhnw-binpack4-48             MipLogLevel=2; StrongBranching=0
+ 648 |     2.3          1     ok better   4e550faa |              138               138    0.0000 | pre_fiball                       MipLogLevel=2; StrongBranching=0
+ 649 |   165.2    3953580     ok better   25264ab3 |      -4783.73339       -4783.73339    0.0000 | pre_gen-ip002                    MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 650 |    10.1     102917     ok better   17b34b09 |       6840.96564        6840.96564    0.0000 | pre_gen-ip054                    MipLogLevel=2; StrongBranching=0
+ 651 |    31.9          1     ok better   4d7ce034 |                1                 1    0.0000 | pre_gfd-schedulen180f7d50m30k18  MipLogLevel=2; StrongBranching=0
+ 652 |   221.5     783083     ok better   27a3f67c |    1.2000126e+09     1.2000126e+09    0.0000 | pre_glass4                       MipLogLevel=2; StrongBranching=0
+ 653 |   589.0     257852     ok better   88a1615d |               23                23    0.0000 | pre_glass-sc                     MipLogLevel=2; StrongBranching=0
+ 654 |   105.9     688823     ok better   b39e3c39 |      -2406733.37       -2406733.37    0.0000 | pre_gmu-35-40                    MipLogLevel=2; StrongBranching=0
+ 655 |   631.9    3729653     ok better   a7226cf4 |      -2607958.33       -2607958.33    0.0000 | pre_gmu-35-50                    MipLogLevel=2; StrongBranching=0
+ 656 |   236.4      47511     ok better   b953931c |               -9                -9    0.0000 | pre_graph20-20-1rand             MipLogLevel=2; StrongBranching=0
+ 657 |   178.1     331196     ok better   8a1f5117 |            19686             19686    0.0000 | pre_graphdraw-domain             MipLogLevel=2; StrongBranching=0
+ 658 |    15.3         59     ok better   8a75af56 |       6382.09905        6382.09905    0.0000 | pre_h80x6320d                    MipLogLevel=2; StrongBranching=0
+ 659 |     2.4          1     ok better   b8249fda |            -2851             -2851    0.0000 | pre_hypothyroid-k1               MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 660 |  1800.0    1566138   stop better   30699b6f |             3942        3936.36292    0.1430 | pre_ic97_potential               MipLogLevel=2; StrongBranching=0
+ 661 |  1800.0    1437362   stop better   ce262586 |             6375         6364.5949    0.1632 | pre_icir97_tension               MipLogLevel=2; StrongBranching=0
+ 662 |     3.5        657     ok better   3f2e1ae6 |       12159.4928        12159.4928    0.0000 | pre_irp                          MipLogLevel=2; StrongBranching=0
+ 663 |    41.5        976     ok better   a1a58369 |       204.081749        204.081749    0.0000 | pre_istanbul-no-cutoff           MipLogLevel=2; StrongBranching=0
+ 664 |    12.7          1     ok better   70e3317a |            -3288             -3288    0.0000 | pre_k1mushroom                   MipLogLevel=2; StrongBranching=0
+ 665 |    39.8       5723     ok better   d44aa1f7 |               24                24    0.0000 | pre_lectsched-5-obj              MipLogLevel=2; StrongBranching=0
+ 666 |   163.9      28443     ok better   349ff7bc |        404227536         404227536    0.0000 | pre_leo1                         MipLogLevel=2; StrongBranching=0
+ 667 |   248.9      44227     ok better   78fb8096 |        404077441         404077441    0.0000 | pre_leo2                         MipLogLevel=2; StrongBranching=0
+ 668 |   438.1      12700     ok better   e03278e2 |          1480195           1480195    0.0000 | pre_lotsize                      MipLogLevel=2; StrongBranching=0
+ 669 |   587.7   11358750     ok better   aebf1353 |           0.0268            0.0268    0.0000 | pre_mad                          MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 670 |    82.0       1058     ok better   ec8a8a29 |             -495              -495    0.0000 | pre_map10                        MipLogLevel=2; StrongBranching=0
+ 671 |   156.5       3432     ok better   b9094e87 |             -111              -111    0.0000 | pre_map16715-04                  MipLogLevel=2; StrongBranching=0
+ 672 |   248.6    3605606     ok better   caf205f0 |      0.999999995       0.999999995    0.0000 | pre_markshare2                   MipLogLevel=2; StrongBranching=0
+ 673 |     0.7       5311     ok better   bba3c65e |                1                 1    0.0000 | pre_markshare_4_0                MipLogLevel=2; StrongBranching=0
+ 674 |    65.8    2408590     ok better   c29edb00 |       11801.1857        11801.1857    0.0000 | pre_mas74                        MipLogLevel=2; StrongBranching=0
+ 675 |     3.2      84680     ok better   7e7aee40 |       40005.0541        40005.0541    0.0000 | pre_mas76                        MipLogLevel=2; StrongBranching=0
+ 676 |     3.3          1     ok better   5db307c8 |            11689             11689    0.0000 | pre_mc11                         MipLogLevel=2; StrongBranching=0
+ 677 |    78.6       7753     ok better   38d2de0a |           211913            211913    0.0000 | pre_mcsched                      MipLogLevel=2; StrongBranching=0
+ 678 |     2.0       3037     ok better    a96b5b0 |           -52301            -52301    0.0000 | pre_mik-250-20-75-4              MipLogLevel=2; StrongBranching=0
+ 679 |   318.9      93228     ok better   29082872 |       326481.143        326481.143    0.0000 | pre_milo-v12-6-r2-40-1           MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 680 |   557.9     205072     ok better   a54ca16e |       109143.494        109143.494    0.0000 | pre_momentum1                    MipLogLevel=2; StrongBranching=0
+ 681 |    73.6       7285     ok better   8c1074e0 |      0.055333761       0.055333761    0.0000 | pre_mushroom-best                MipLogLevel=2; StrongBranching=0
+ 682 |     9.8         75     ok better   2d47aec8 |           -21718            -21718    0.0000 | pre_mzzv11                       MipLogLevel=2; StrongBranching=0
+ 683 |     6.0          1     ok better   ab99b664 |           -20540            -20540    0.0000 | pre_mzzv42z                      MipLogLevel=2; StrongBranching=0
+ 684 |    18.2       1202     ok better   5644a02c |            52200             52200    0.0000 | pre_n2seq36q                     MipLogLevel=2; StrongBranching=0
+ 685 |    25.0       5022     ok better   1ee7a54b |           130800            130800    0.0000 | pre_n3div36                      MipLogLevel=2; StrongBranching=0
+ 686 |     2.8        216     ok better   ed7f45bf |             8105              8105    0.0000 | pre_n5-3                         MipLogLevel=2; StrongBranching=0
+ 687 |    25.3     847143     ok better   4d6b58dc |               15                15    0.0000 | pre_neos5                        MipLogLevel=2; StrongBranching=0
+ 688 |     2.4          1     ok better   a6fb8257 |            -3719             -3719    0.0000 | pre_neos8                        MipLogLevel=2; StrongBranching=0
+ 689 |     3.3       6464     ok better   51119aa6 |      0.150002577       0.150002577    0.0000 | pre_neos17                       MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 690 |     0.1       1033     ok     ok   805a5cd0 |            1e+20             1e+20        -- | pre_neos859080                   MipLogLevel=2; StrongBranching=0
+ 691 |    57.8          2     ok better    eebef90 |              203               203    0.0000 | pre_neos-631710                  MipLogLevel=2; StrongBranching=0
+ 692 |    70.8       5257     ok better   f2ccde7f |           184380            184380    0.0000 | pre_neos-662469                  MipLogLevel=2; StrongBranching=0
+ 693 |     1.4          1     ok better   cf5d2ba5 |               30                30    0.0000 | pre_neos-787933                  MipLogLevel=2; StrongBranching=0
+ 694 |     0.7          1     ok better   61b02c22 |        112.00152         112.00152    0.0000 | pre_neos-827175                  MipLogLevel=2; StrongBranching=0
+ 695 |   269.3        413     ok better   272276c7 |        2351.4031         2351.4031    0.0000 | pre_neos-848589                  MipLogLevel=2; StrongBranching=0
+ 696 |     4.5          4     ok better   6520703f |             3201              3201    0.0000 | pre_neos-860300                  MipLogLevel=2; StrongBranching=0
+ 697 |  1800.0       6207   stop better   872e7dff |       113.656648        113.355228    0.2652 | pre_neos-873061                  MipLogLevel=2; StrongBranching=0
+ 698 |  1800.0    3279538   stop better    a7619f8 |            54.76        54.6827876    0.1410 | pre_neos-911970                  MipLogLevel=2; StrongBranching=0
+ 699 |    14.1          7     ok better    cf96d68 |              318               318    0.0000 | pre_neos-933966                  MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 700 |     4.5          1     ok better   c7577d5d |                4                 4    0.0000 | pre_neos-950242                  MipLogLevel=2; StrongBranching=0
+ 701 |    10.7         31     ok better   455aafa2 |      -237.756681       -237.756681    0.0000 | pre_neos-957323                  MipLogLevel=2; StrongBranching=0
+ 702 |    21.5        127     ok better   484a29cd |             -238              -238    0.0000 | pre_neos-960392                  MipLogLevel=2; StrongBranching=0
+ 703 |     3.7          1     ok better   29af9be1 |              161               161    0.0000 | pre_neos-1122047                 MipLogLevel=2; StrongBranching=0
+ 704 |     0.6          1     ok better   7ad9adaa |             -309              -309    0.0000 | pre_neos-1171448                 MipLogLevel=2; StrongBranching=0
+ 705 |    24.8       1920     ok better   1b012cba |             -195              -195    0.0000 | pre_neos-1171737                 MipLogLevel=2; StrongBranching=0
+ 706 |   354.0       4641     ok better   70998c74 |               46                46    0.0000 | pre_neos-1354092                 MipLogLevel=2; StrongBranching=0
+ 707 |     9.2        207     ok better   bfe3e168 |           -17783            -17783    0.0000 | pre_neos-1445765                 MipLogLevel=2; StrongBranching=0
+ 708 |   173.5      27718     ok better   ae3672e2 |              176               176    0.0000 | pre_neos-1456979                 MipLogLevel=2; StrongBranching=0
+ 709 |     9.4        724     ok better   62a0f9ac |               91                91    0.0000 | pre_neos-1582420                 MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 710 |  1800.0   39495955   stop better   cd162113 |         1.810748                 0        -- | pre_neos-2657525-crna            MipLogLevel=2; StrongBranching=0
+ 711 |    14.2        984     ok better    e854e62 |           2008.2            2008.2    0.0000 | pre_neos-2746589-doon            MipLogLevel=2; StrongBranching=0
+ 712 |     7.0        854     ok better   6834325d |      -2.38806169       -2.38806169    0.0000 | pre_neos-2978193-inde            MipLogLevel=2; StrongBranching=0
+ 713 |     2.0          1     ok better   45a4e0f0 |       -607702988        -607702988    0.0000 | pre_neos-2987310-joes            MipLogLevel=2; StrongBranching=0
+ 714 |     1.4          1     ok better   133e3341 |                0                 0    0.0000 | pre_neos-3004026-krka            MipLogLevel=2; StrongBranching=0
+ 715 |     1.8       7187     ok better   c180166e |             1600              1600    0.0000 | pre_neos-3046615-murg            MipLogLevel=2; StrongBranching=0
+ 716 |     2.3       2422     ok better   48a94d57 |          6307996           6307996    0.0000 | pre_neos-3083819-nubu            MipLogLevel=2; StrongBranching=0
+ 717 |    54.9        477     ok better   11f9cc49 |            71320             71320    0.0000 | pre_neos-3216931-puriri          MipLogLevel=2; StrongBranching=0
+ 718 |     0.9          1     ok better   169d02c2 |              453               453    0.0000 | pre_neos-3381206-awhea           MipLogLevel=2; StrongBranching=0
+ 719 |   106.0       3070     ok better   73190dfd |          0.06725           0.06725    0.0000 | pre_neos-3402294-bobin           MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 720 |   249.3       3031     ok better   aeef985d |            -34.7             -34.7    0.0000 | pre_neos-3555904-turama          MipLogLevel=2; StrongBranching=0
+ 721 |   251.3     195700     ok better   1dd47c30 |        988585.62         988585.62    0.0000 | pre_neos-3627168-kasai           MipLogLevel=2; StrongBranching=0
+ 722 |   213.0        522     ok     ok   44566b5b |            1e+20             1e+20        -- | pre_neos-3988577-wolgan          MipLogLevel=2; StrongBranching=0
+ 723 |    52.0         15     ok better   db13d287 |           2.1416            2.1416    0.0000 | pre_neos-4300652-rahue           MipLogLevel=2; StrongBranching=0
+ 724 |   184.8        225     ok better   78cd0b8d |         33.38473          33.38473    0.0000 | pre_neos-4387871-tavua           MipLogLevel=2; StrongBranching=0
+ 725 |    21.8         12     ok better   8afb431f |        45.370167         45.370167    0.0000 | pre_neos-4413714-turia           MipLogLevel=2; StrongBranching=0
+ 726 |    64.8        941     ok better   6f06dcf9 |             61.6              61.6    0.0000 | pre_neos-4532248-waihi           MipLogLevel=2; StrongBranching=0
+ 727 |   121.3       2093     ok better   e5f05eaf |        27265.706         27265.706    0.0000 | pre_neos-4647030-tutaki          MipLogLevel=2; StrongBranching=0
+ 728 |    14.3       1534     ok better    7fa8254 |       25009.6634        25009.6634    0.0000 | pre_neos-4722843-widden          MipLogLevel=2; StrongBranching=0
+ 729 |   118.7      58298     ok better   e596dc24 |        283627957         283627957    0.0000 | pre_neos-4738912-atrato          MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 730 |    64.6       1646     ok better   a948ff8f |       1613.03885        1613.03885    0.0000 | pre_neos-4763324-toguru          MipLogLevel=2; StrongBranching=0
+ 731 |  1355.1     693649     ok better   d52decd7 |          2612710           2612710    0.0000 | pre_neos-4954672-berkel          MipLogLevel=2; StrongBranching=0
+ 732 |    95.1         31     ok better   4605b24d |              182               182    0.0000 | pre_neos-5052403-cygnet          MipLogLevel=2; StrongBranching=0
+ 733 |  1341.7     105382     ok better   8b6cbcd2 |             6260              6260    0.0000 | pre_neos-5093327-huahum          MipLogLevel=2; StrongBranching=0
+ 734 |   161.7      99674     ok better   e3b2fd31 |             3645              3645    0.0000 | pre_neos-5107597-kakapo          MipLogLevel=2; StrongBranching=0
+ 735 |    94.5      15256     ok better   17f29c02 |      0.110287132       0.110287132    0.0000 | pre_neos-5188808-nattai          MipLogLevel=2; StrongBranching=0
+ 736 |  1155.2     120790     ok better   aeecc6af |      0.003835496       0.003835496    0.0000 | pre_neos-5195221-niemur          MipLogLevel=2; StrongBranching=0
+ 737 |     1.7          1     ok better   f79e215f |              214               214    0.0000 | pre_net12                        MipLogLevel=2; StrongBranching=0
+ 738 |   157.4        453     ok better   fc7eff02 |              242               242    0.0000 | pre_netdiversion                 MipLogLevel=2; StrongBranching=0
+ 739 |    55.6        767     ok better   7d78c229 |              231               231    0.0000 | pre_nexp-150-20-8-5              MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 740 |   669.6       1406     ok better   a5fd4abb |                0                 0    0.0000 | pre_ns1116954                    MipLogLevel=2; StrongBranching=0
+ 741 |     4.2        191     ok better   8d5db318 |                2                 2    0.0000 | pre_ns1208400                    MipLogLevel=2; StrongBranching=0
+ 742 |   649.4        381     ok better   2ef57975 |      -1524.33333       -1524.33333    0.0000 | pre_ns1644855                    MipLogLevel=2; StrongBranching=0
+ 743 |   787.3        446     ok better   aa43b5f7 |      -549.214385       -549.214385    0.0000 | pre_ns1760995                    MipLogLevel=2; StrongBranching=0
+ 744 |    26.6       5755     ok better   278296ed |            20622             20622    0.0000 | pre_ns1830653                    MipLogLevel=2; StrongBranching=0
+ 745 |    42.7       7581     ok better   a6930d0d |                0                 0    0.0000 | pre_ns1952667                    MipLogLevel=2; StrongBranching=0
+ 746 |    11.8      10562     ok better   a808ba0f |            53905             53905    0.0000 | pre_nu25-pr12                    MipLogLevel=2; StrongBranching=0
+ 747 |     6.5         31     ok better   bd78f56f |               58                58    0.0000 | pre_nursesched-sprint02          MipLogLevel=2; StrongBranching=0
+ 748 |     3.0         75     ok better   232deb56 |            16862             16862    0.0000 | pre_nw04                         MipLogLevel=2; StrongBranching=0
+ 749 |     0.7          1     ok better   9f8bb2ff |            15078             15078    0.0000 | pre_p200x1188c                   MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 750 |     3.2          1     ok better   e94e48d4 |                1                 1    0.0000 | pre_peg-solitaire-a3             MipLogLevel=2; StrongBranching=0
+ 751 |     5.7       1135     ok better   cdbe28e6 |      -14339.3534       -14339.3534    0.0000 | pre_pg5_34                       MipLogLevel=2; StrongBranching=0
+ 752 |     2.0        345     ok better   b50db3f4 |      -8674.34261       -8674.34261    0.0000 | pre_pg                           MipLogLevel=2; StrongBranching=0
+ 753 |  1800.0      10071   stop better   565e398d |       2625532.49        2621587.88    0.1502 | pre_physiciansched3-3            MipLogLevel=2; StrongBranching=0
+ 754 |     0.9          1     ok better   dc3992af |            49324             49324    0.0000 | pre_physiciansched6-2            MipLogLevel=2; StrongBranching=0
+ 755 |     3.1          1     ok better   e632f4ae |           125055            125055    0.0000 | pre_piperout-08                  MipLogLevel=2; StrongBranching=0
+ 756 |     5.1          1     ok better   bb0af971 |             8124              8124    0.0000 | pre_piperout-27                  MipLogLevel=2; StrongBranching=0
+ 757 |    40.9     205548     ok better   26fb7e32 |               11                11    0.0000 | pre_pk1                          MipLogLevel=2; StrongBranching=0
+ 758 |  1800.0     145519   stop better   18979647 |             1747        1742.43651    0.2612 | pre_proteindesign122trx11p8      MipLogLevel=2; StrongBranching=0
+ 759 |     4.0          9     ok better   50a1fdd0 |              340               340    0.0000 | pre_qap10                        MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 760 |   148.0      45641     ok better   13200384 |            17566             17566    0.0000 | pre_radiationm18-12-05           MipLogLevel=2; StrongBranching=0
+ 761 |   319.0        129     ok better   cba3bdd4 |      -70.5699643       -70.5699643    0.0000 | pre_rail01                       MipLogLevel=2; StrongBranching=0
+ 762 |  1800.0        351   stop better   74810297 |      -200.394356        -204.29625       1.9 | pre_rail02                       MipLogLevel=2; StrongBranching=0
+ 763 |    51.4       4641     ok better   86335881 |              174               174    0.0000 | pre_rail507                      MipLogLevel=2; StrongBranching=0
+ 764 |   111.3      41880     ok better   2066041d |             3712              3712    0.0000 | pre_ran14x18-disj-8              MipLogLevel=2; StrongBranching=0
+ 765 |    86.6     100033     ok better   b62470de |       165395.275        165395.275    0.0000 | pre_rd-rplusc-21                 MipLogLevel=2; StrongBranching=0
+ 766 |   780.8     787796     ok better   464e0f22 |      -36800603.2       -36800603.2    0.0000 | pre_reblock115                   MipLogLevel=2; StrongBranching=0
+ 767 |     4.9        867     ok better   ed6b3f2b |              423               423    0.0000 | pre_rmatr100-p10                 MipLogLevel=2; StrongBranching=0
+ 768 |    78.8      64809     ok better   954c1cb2 |         -6020203          -6020203    0.0000 | pre_rocI-4-11                    MipLogLevel=2; StrongBranching=0
+ 769 |   208.8      27544     ok better    4f7ec98 |            11460             11460    0.0000 | pre_rococoC10-001000             MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 770 |    29.3       1348     ok better   3147a98f |      -63.2084921       -63.2084921    0.0000 | pre_roi2alpha3n4                 MipLogLevel=2; StrongBranching=0
+ 771 |  1571.4      19652     ok better   e0bb04eb |      -52.3222744       -52.3222744    0.0000 | pre_roi5alpha10n8                MipLogLevel=2; StrongBranching=0
+ 772 |    19.6       7094     ok better   bc9ba918 |            12890             12890    0.0000 | pre_roll3000                     MipLogLevel=2; StrongBranching=0
+ 773 |   100.7       4715     ok better   7f39906a |     -0.171780378      -0.171780378    0.0000 | pre_s250r10                      MipLogLevel=2; StrongBranching=0
+ 774 |    60.9       1058     ok better   19530e35 |              -19               -19    0.0000 | pre_satellites2-40               MipLogLevel=2; StrongBranching=0
+ 775 |    33.7        641     ok better   7cb805f7 |              -19               -19    0.0000 | pre_satellites2-60-fs            MipLogLevel=2; StrongBranching=0
+ 776 |   152.6          1     ok better   792804d2 |           3217.7            3217.7    0.0000 | pre_savsched1                    MipLogLevel=2; StrongBranching=0
+ 777 |  1800.0     966652   stop better   88a6d524 |      -230.989162       -231.008572    0.0084 | pre_sct2                         MipLogLevel=2; StrongBranching=0
+ 778 |    15.4       2577     ok better    4ffe309 |       410.763701        410.763701    0.0000 | pre_seymour1                     MipLogLevel=2; StrongBranching=0
+ 779 |  1800.0     169756   stop better   efa760f0 |              423        420.724529    0.5379 | pre_seymour                      MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 780 |  1800.0      70235   stop better    e77601f |       8128831.18        8121764.58    0.0869 | pre_sing44                       MipLogLevel=2; StrongBranching=0
+ 781 |  1110.3      57226     ok better   adf87801 |       7753674.85        7753674.85    0.0000 | pre_sing326                      MipLogLevel=2; StrongBranching=0
+ 782 |   292.2      35515     ok better   34826c72 |        660705646         660705646    0.0000 | pre_sp97ar                       MipLogLevel=2; StrongBranching=0
+ 783 |   155.7      21229     ok better   715011f2 |        529740623         529740623    0.0000 | pre_sp98ar                       MipLogLevel=2; StrongBranching=0
+ 784 |     0.1          1     ok better   87c5061f |               69                69    0.0000 | pre_sp150x300d                   MipLogLevel=2; StrongBranching=0
+ 785 |    67.3          1     ok better   72d67a49 |             -394              -394    0.0000 | pre_splice1k1                    MipLogLevel=2; StrongBranching=0
+ 786 |  1784.2       2972     ok better   83881764 |               15                15    0.0000 | pre_square41                     MipLogLevel=2; StrongBranching=0
+ 787 |   133.2       4821     ok better   ff5daa27 |       51906.4774        51906.4774    0.0000 | pre_supportcase6                 MipLogLevel=2; StrongBranching=0
+ 788 |    36.5        175     ok better   3604a49d |      -1132.22317       -1132.22317    0.0000 | pre_supportcase7                 MipLogLevel=2; StrongBranching=0
+ 789 |     5.0         95     ok better    aad0649 |               48                48    0.0000 | pre_supportcase18                MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 790 |   944.2    1230220     ok better   ad59b075 |       1745.12418        1745.12418    0.0000 | pre_supportcase26                MipLogLevel=2; StrongBranching=0
+ 791 |    29.9       3573     ok better   4e7e4f76 |             -345              -345    0.0000 | pre_supportcase33                MipLogLevel=2; StrongBranching=0
+ 792 |   296.6      32457     ok better   c539c34d |       24256.3123        24256.3123    0.0000 | pre_supportcase40                MipLogLevel=2; StrongBranching=0
+ 793 |   192.1      65422     ok better   a06dad79 |       7.75863072        7.75863072    0.0000 | pre_supportcase42                MipLogLevel=2; StrongBranching=0
+ 794 |     4.5        935     ok better   600964fe |       379.071296        379.071296    0.0000 | pre_swath1                       MipLogLevel=2; StrongBranching=0
+ 795 |    88.6      35349     ok better   4b87e36c |       397.761344        397.761344    0.0000 | pre_swath3                       MipLogLevel=2; StrongBranching=0
+ 796 |   209.3        586     ok better   770f4673 |       24.1631944        24.1631944    0.0000 | pre_tbfp-network                 MipLogLevel=2; StrongBranching=0
+ 797 |   221.2          1     ok better   c3384818 |            40417             40417    0.0000 | pre_thor50dday                   MipLogLevel=2; StrongBranching=0
+ 798 |    29.9      21848     ok better   4b649d8c |           764772            764772    0.0000 | pre_timtab1                      MipLogLevel=2; StrongBranching=0
+ 799 |    90.5     153655     ok better   2a3bce5a |           130596            130596    0.0000 | pre_tr12-30                      MipLogLevel=2; StrongBranching=0
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 800 |  1800.0    1635017   stop better   db768157 |            71920        44841.7785      37.7 | pre_traininstance2               MipLogLevel=2; StrongBranching=0
+ 801 |    29.9     138335     ok better   1631610e |            28290             28290    0.0000 | pre_traininstance6               MipLogLevel=2; StrongBranching=0
+ 802 |   150.7      21237     ok better   4147313f |          5189487           5189487    0.0000 | pre_trento1                      MipLogLevel=2; StrongBranching=0
+ 803 |    10.9          1     ok better   4d020f04 |          22.8681           22.8681    0.0000 | pre_triptim1                     MipLogLevel=2; StrongBranching=0
+ 804 |    31.6       2628     ok better   f5c81f8e |       11507.4051        11507.4051    0.0000 | pre_uccase12                     MipLogLevel=2; StrongBranching=0
+ 805 |   141.3      18002     ok better   f77b93e1 |              314               314    0.0000 | pre_uct-subprob                  MipLogLevel=2; StrongBranching=0
+ 806 |    43.5        108     ok better   659cdbcf |       19635558.2        19635558.2    0.0000 | pre_unitcal_7                    MipLogLevel=2; StrongBranching=0
+ 807 |   472.6     555601     ok better   33e7a367 |         -149.375          -149.375    0.0000 | pre_var-smallemery-m6j6          MipLogLevel=2; StrongBranching=0
+ 808 |     3.2          1     ok better   c6e9d978 |              302               302    0.0000 | pre_30n20b8                      MipLogLevel=2; StrongBranching=3
+ 809 |   375.8     102882     ok better   53a13b0e |       3311.17998        3311.17998    0.0000 | pre_50v-10                       MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 810 |    62.6          1     ok better   33fb1f72 |                0                 0    0.0000 | pre_academictimetablesmall       MipLogLevel=2; StrongBranching=3
+ 811 |     6.7        388     ok better   d51cf460 |            26374             26374    0.0000 | pre_air05                        MipLogLevel=2; StrongBranching=3
+ 812 |     6.3          1     ok better   7b9e3247 |               -3                -3    0.0000 | pre_app1-1                       MipLogLevel=2; StrongBranching=3
+ 813 |   173.5        103     ok better   a5f005ec |              -41               -41    0.0000 | pre_app1-2                       MipLogLevel=2; StrongBranching=3
+ 814 |   398.7      10771     ok better   3f759040 |       90.0098792        90.0098792    0.0000 | pre_atlanta-ip                   MipLogLevel=2; StrongBranching=3
+ 815 |  1800.0     120508   stop better   2c67dcc5 |         24544.25        23105.7057       5.9 | pre_b1c1s1                       MipLogLevel=2; StrongBranching=3
+ 816 |     1.1          1     ok better   8f755dba |              754               754    0.0000 | pre_beasleyC3                    MipLogLevel=2; StrongBranching=3
+ 817 |     2.3       2325     ok better   be860764 |       6742.20002        6742.20002    0.0000 | pre_binkar10_1                   MipLogLevel=2; StrongBranching=3
+ 818 |   173.2      16527     ok better   e2be6e39 |       6205.21471        6205.21471    0.0000 | pre_blp-ar98                     MipLogLevel=2; StrongBranching=3
+ 819 |   113.6       7700     ok better   c19146fc |       4491.44758        4491.44758    0.0000 | pre_blp-ic98                     MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 820 |     2.4          1     ok better   39d70c4d |                1                 1    0.0000 | pre_bnatt400                     MipLogLevel=2; StrongBranching=3
+ 821 |     8.0          1     ok     ok   782566e6 |            1e+20             1e+20        -- | pre_bnatt500                     MipLogLevel=2; StrongBranching=3
+ 822 |    14.9          1     ok better    255cc76 |               24                24    0.0000 | pre_brazil3                      MipLogLevel=2; StrongBranching=3
+ 823 |   319.9       9781     ok better   595a5390 |       33283.8532        33283.8532    0.0000 | pre_buildingenergy               MipLogLevel=2; StrongBranching=3
+ 824 |     0.8          1     ok better   bde5a703 |                0                 0    0.0000 | pre_cbs-cta                      MipLogLevel=2; StrongBranching=3
+ 825 |     0.1          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex512-7          MipLogLevel=2; StrongBranching=3
+ 826 |     0.7          0     ok better   207d27bc |                4                 4    0.0000 | pre_chromaticindex1024-7         MipLogLevel=2; StrongBranching=3
+ 827 |  1067.0      96686     ok better   de67c419 |       55789389.9        55789389.9    0.0000 | pre_cmflsp50-24-8-8              MipLogLevel=2; StrongBranching=3
+ 828 |    40.0       9100     ok better   a36b447b |              252               252    0.0000 | pre_CMS750_4                     MipLogLevel=2; StrongBranching=3
+ 829 |   178.5        426     ok better   6aed77f0 |       2639942.06        2639942.06    0.0000 | pre_co-100                       MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 830 |    22.8         94     ok better   f16fd615 |              -12               -12    0.0000 | pre_cod105                       MipLogLevel=2; StrongBranching=3
+ 831 |     2.3          1     ok better   45dcf11c |                6                 6    0.0000 | pre_comp07-2idx                  MipLogLevel=2; StrongBranching=3
+ 832 |   905.8     323110     ok better   b511ebab |       25148940.6        25148940.6    0.0000 | pre_cost266-UUE                  MipLogLevel=2; StrongBranching=3
+ 833 |  1253.0        135     ok better   80b8d054 |                0                 0    0.0000 | pre_cryptanalysiskb128n5obj16    MipLogLevel=2; StrongBranching=3
+ 834 |   203.7      48026     ok better   3f3271f2 |              351               351    0.0000 | pre_csched007                    MipLogLevel=2; StrongBranching=3
+ 835 |    42.6      55095     ok better   bf431b33 |              173               173    0.0000 | pre_csched008                    MipLogLevel=2; StrongBranching=3
+ 836 |    17.2         14     ok better   d3e5ce05 |       576.344633        576.344633    0.0000 | pre_dano3_3                      MipLogLevel=2; StrongBranching=3
+ 837 |    34.6        171     ok better   33fc7234 |       576.924916        576.924916    0.0000 | pre_dano3_5                      MipLogLevel=2; StrongBranching=3
+ 838 |     1.8          1     ok better   2b107123 |             -160              -160    0.0000 | pre_decomp2                      MipLogLevel=2; StrongBranching=3
+ 839 |     1.2          2     ok better   6d6b0424 |       101282.647        101282.647    0.0000 | pre_drayage-25-23                MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 840 |     0.3          1     ok better   6c4ae80f |       103333.874        103333.874    0.0000 | pre_drayage-100-23               MipLogLevel=2; StrongBranching=3
+ 841 |    23.6       3414     ok better   46dc7838 |       934.007916        934.007916    0.0000 | pre_eil33-2                      MipLogLevel=2; StrongBranching=3
+ 842 |     0.1          1     ok better   c2a21fcc |               37                37    0.0000 | pre_enlight_hard                 MipLogLevel=2; StrongBranching=3
+ 843 |     0.1          0     ok better   207d27bc |               81                81    0.0000 | pre_ex9                          MipLogLevel=2; StrongBranching=3
+ 844 |     0.1          0     ok better   207d27bc |              100               100    0.0000 | pre_ex10                         MipLogLevel=2; StrongBranching=3
+ 845 |     0.8          1     ok better   4ebf1467 |            65887             65887    0.0000 | pre_exp-1-500-5-5                MipLogLevel=2; StrongBranching=3
+ 846 |    61.9       1733     ok better   9c6259c9 |              174               174    0.0000 | pre_fast0507                     MipLogLevel=2; StrongBranching=3
+ 847 |    25.5      80704     ok better   fc0dfb26 |              230               230    0.0000 | pre_fastxgemm-n2r6s0t2           MipLogLevel=2; StrongBranching=3
+ 848 |     5.3      21883     ok     ok   6c850ff0 |            1e+20             1e+20        -- | pre_fhnw-binpack4-4              MipLogLevel=2; StrongBranching=3
+ 849 |     0.3          1     ok better   65c27aec |                0                 0    0.0000 | pre_fhnw-binpack4-48             MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 850 |     2.3          1     ok better   4e550faa |              138               138    0.0000 | pre_fiball                       MipLogLevel=2; StrongBranching=3
+ 851 |   150.5    3737211     ok better   edca7fe6 |      -4783.73339       -4783.73339    0.0000 | pre_gen-ip002                    MipLogLevel=2; StrongBranching=3
+ 852 |     4.0      57677     ok better   32b6eb9d |       6840.96564        6840.96564    0.0000 | pre_gen-ip054                    MipLogLevel=2; StrongBranching=3
+ 853 |    32.1          1     ok better   4d7ce034 |                1                 1    0.0000 | pre_gfd-schedulen180f7d50m30k18  MipLogLevel=2; StrongBranching=3
+ 854 |    44.4     127500     ok better   60f68cbd |    1.2000126e+09     1.2000126e+09    0.0000 | pre_glass4                       MipLogLevel=2; StrongBranching=3
+ 855 |   663.0     253361     ok better   82e39747 |               23                23    0.0000 | pre_glass-sc                     MipLogLevel=2; StrongBranching=3
+ 856 |    80.5     528997     ok better   f53c4e41 |      -2406733.37       -2406733.37    0.0000 | pre_gmu-35-40                    MipLogLevel=2; StrongBranching=3
+ 857 |   364.7    2011503     ok better   6afb9e5d |      -2607958.33       -2607958.33    0.0000 | pre_gmu-35-50                    MipLogLevel=2; StrongBranching=3
+ 858 |   129.5      26567     ok better   1c3295a9 |               -9                -9    0.0000 | pre_graph20-20-1rand             MipLogLevel=2; StrongBranching=3
+ 859 |   132.6     262718     ok better   fe979559 |            19686             19686    0.0000 | pre_graphdraw-domain             MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 860 |    12.1          2     ok better   2a3ec962 |       6382.09905        6382.09905    0.0000 | pre_h80x6320d                    MipLogLevel=2; StrongBranching=3
+ 861 |     2.4          1     ok better   b8249fda |            -2851             -2851    0.0000 | pre_hypothyroid-k1               MipLogLevel=2; StrongBranching=3
+ 862 |  1588.8    1457479     ok better    2538542 |             3942              3942    0.0000 | pre_ic97_potential               MipLogLevel=2; StrongBranching=3
+ 863 |    57.5      41359     ok better   8b9611bb |             6375              6375    0.0000 | pre_icir97_tension               MipLogLevel=2; StrongBranching=3
+ 864 |     3.6         49     ok better   3c3c8202 |       12159.4928        12159.4928    0.0000 | pre_irp                          MipLogLevel=2; StrongBranching=3
+ 865 |    46.6       1482     ok better   e2308743 |       204.081749        204.081749    0.0000 | pre_istanbul-no-cutoff           MipLogLevel=2; StrongBranching=3
+ 866 |    12.4          1     ok better   70e3317a |            -3288             -3288    0.0000 | pre_k1mushroom                   MipLogLevel=2; StrongBranching=3
+ 867 |    40.2       4795     ok better   d8ccd09b |               24                24    0.0000 | pre_lectsched-5-obj              MipLogLevel=2; StrongBranching=3
+ 868 |   201.4      38705     ok better    66b33a0 |        404227536         404227536    0.0000 | pre_leo1                         MipLogLevel=2; StrongBranching=3
+ 869 |   491.9      63428     ok better   7deaa38c |        404077441         404077441    0.0000 | pre_leo2                         MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 870 |   584.4      16062     ok better   50f44bda |          1480195           1480195    0.0000 | pre_lotsize                      MipLogLevel=2; StrongBranching=3
+ 871 |   225.5    4703608     ok better   c4a0baf1 |           0.0268            0.0268    0.0000 | pre_mad                          MipLogLevel=2; StrongBranching=3
+ 872 |    44.4        588     ok better   2b4d2255 |             -495              -495    0.0000 | pre_map10                        MipLogLevel=2; StrongBranching=3
+ 873 |   129.2       2641     ok better    55d1d75 |             -111              -111    0.0000 | pre_map16715-04                  MipLogLevel=2; StrongBranching=3
+ 874 |   134.3    2032349     ok better   aba0006c |       1.00000002                 1    0.0000 | pre_markshare2                   MipLogLevel=2; StrongBranching=3
+ 875 |     0.8       4911     ok better   b5d36c54 |                1                 1    0.0000 | pre_markshare_4_0                MipLogLevel=2; StrongBranching=3
+ 876 |    44.0    1479215     ok better   d033afd4 |       11801.1857        11801.1857    0.0000 | pre_mas74                        MipLogLevel=2; StrongBranching=3
+ 877 |    11.6      87284     ok better   c1e01068 |       40005.0541        40005.0541    0.0000 | pre_mas76                        MipLogLevel=2; StrongBranching=3
+ 878 |     3.4          1     ok better   5db307c8 |            11689             11689    0.0000 | pre_mc11                         MipLogLevel=2; StrongBranching=3
+ 879 |    32.5       3671     ok better   8c911d71 |           211913            211913    0.0000 | pre_mcsched                      MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 880 |     0.9       1180     ok better   a193d4b2 |           -52301            -52301    0.0000 | pre_mik-250-20-75-4              MipLogLevel=2; StrongBranching=3
+ 881 |   178.5      40593     ok better    e31637f |       326481.143        326481.143    0.0000 | pre_milo-v12-6-r2-40-1           MipLogLevel=2; StrongBranching=3
+ 882 |  1800.0        287   stop better   248a23c9 |       192740.616        96299.0215      50.0 | pre_momentum1                    MipLogLevel=2; StrongBranching=3
+ 883 |    76.7       4586     ok better   9961f67a |      0.055333761       0.055333761    0.0000 | pre_mushroom-best                MipLogLevel=2; StrongBranching=3
+ 884 |    10.2         13     ok better   ed0b5ac4 |           -21718            -21718    0.0000 | pre_mzzv11                       MipLogLevel=2; StrongBranching=3
+ 885 |     6.2          1     ok better   ab99b664 |           -20540            -20540    0.0000 | pre_mzzv42z                      MipLogLevel=2; StrongBranching=3
+ 886 |    18.0        478     ok better   d1c58925 |            52200             52200    0.0000 | pre_n2seq36q                     MipLogLevel=2; StrongBranching=3
+ 887 |    24.0       4934     ok better   114ab19a |           130800            130800    0.0000 | pre_n3div36                      MipLogLevel=2; StrongBranching=3
+ 888 |     3.1        165     ok better   ccb89b04 |             8105              8105    0.0000 | pre_n5-3                         MipLogLevel=2; StrongBranching=3
+ 889 |    32.8     858990     ok better   d413f699 |               15                15    0.0000 | pre_neos5                        MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 890 |     2.3          1     ok better   a6fb8257 |            -3719             -3719    0.0000 | pre_neos8                        MipLogLevel=2; StrongBranching=3
+ 891 |     5.6      12139     ok better   549a5ed8 |      0.150002577       0.150002577    0.0000 | pre_neos17                       MipLogLevel=2; StrongBranching=3
+ 892 |     0.1        541     ok     ok    7c43391 |            1e+20             1e+20        -- | pre_neos859080                   MipLogLevel=2; StrongBranching=3
+ 893 |    79.4          2     ok better    eebef90 |              203               203    0.0000 | pre_neos-631710                  MipLogLevel=2; StrongBranching=3
+ 894 |    72.3       2214     ok better   81091a74 |           184380            184380    0.0000 | pre_neos-662469                  MipLogLevel=2; StrongBranching=3
+ 895 |     1.3          1     ok better   cf5d2ba5 |               30                30    0.0000 | pre_neos-787933                  MipLogLevel=2; StrongBranching=3
+ 896 |     0.7          1     ok better   61b02c22 |        112.00152         112.00152    0.0000 | pre_neos-827175                  MipLogLevel=2; StrongBranching=3
+ 897 |   249.4         42     ok better   46e9b844 |        2351.4031         2351.4031    0.0000 | pre_neos-848589                  MipLogLevel=2; StrongBranching=3
+ 898 |     3.1          1     ok better   4525b9e0 |             3201              3201    0.0000 | pre_neos-860300                  MipLogLevel=2; StrongBranching=3
+ 899 |  1800.0       6248   stop better   e71b43b8 |       113.679796        113.483895    0.1723 | pre_neos-873061                  MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 900 |  1800.0     662972   stop better   41ecb609 |            55.22             52.16       5.5 | pre_neos-911970                  MipLogLevel=2; StrongBranching=3
+ 901 |    16.3         31     ok better    cd7a801 |              318               318    0.0000 | pre_neos-933966                  MipLogLevel=2; StrongBranching=3
+ 902 |     4.4          1     ok better   c7577d5d |                4                 4    0.0000 | pre_neos-950242                  MipLogLevel=2; StrongBranching=3
+ 903 |     7.9          1     ok better   857dfb61 |      -237.756681       -237.756681    0.0000 | pre_neos-957323                  MipLogLevel=2; StrongBranching=3
+ 904 |    25.4        127     ok better   484a29cd |             -238              -238    0.0000 | pre_neos-960392                  MipLogLevel=2; StrongBranching=3
+ 905 |     3.7          1     ok better   29af9be1 |              161               161    0.0000 | pre_neos-1122047                 MipLogLevel=2; StrongBranching=3
+ 906 |     0.7          1     ok better   7ad9adaa |             -309              -309    0.0000 | pre_neos-1171448                 MipLogLevel=2; StrongBranching=3
+ 907 |    14.9        826     ok better   51b59764 |             -195              -195    0.0000 | pre_neos-1171737                 MipLogLevel=2; StrongBranching=3
+ 908 |   209.7       2092     ok better   4ccf2f3e |               46                46    0.0000 | pre_neos-1354092                 MipLogLevel=2; StrongBranching=3
+ 909 |     9.4         11     ok better   3eeec189 |           -17783            -17783    0.0000 | pre_neos-1445765                 MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 910 |    60.2       5086     ok better   30832178 |              176               176    0.0000 | pre_neos-1456979                 MipLogLevel=2; StrongBranching=3
+ 911 |     8.0        411     ok better     dc94d7 |               91                91    0.0000 | pre_neos-1582420                 MipLogLevel=2; StrongBranching=3
+ 912 |   443.6    5626925     ok better   e2e590cf |         1.810748          1.810748    0.0000 | pre_neos-2657525-crna            MipLogLevel=2; StrongBranching=3
+ 913 |    29.6      19572     ok better   d4fac281 |           2008.2            2008.2    0.0000 | pre_neos-2746589-doon            MipLogLevel=2; StrongBranching=3
+ 914 |     9.1       1750     ok better   646e8b8d |      -2.38806169       -2.38806169    0.0000 | pre_neos-2978193-inde            MipLogLevel=2; StrongBranching=3
+ 915 |     2.0          1     ok better   45a4e0f0 |       -607702988        -607702988    0.0000 | pre_neos-2987310-joes            MipLogLevel=2; StrongBranching=3
+ 916 |     1.3          1     ok better   133e3341 |                0                 0    0.0000 | pre_neos-3004026-krka            MipLogLevel=2; StrongBranching=3
+ 917 |     1.5       6318     ok better   1ddcca83 |             1600              1600    0.0000 | pre_neos-3046615-murg            MipLogLevel=2; StrongBranching=3
+ 918 |     3.0       2440     ok better   88dfff45 |          6307996           6307996    0.0000 | pre_neos-3083819-nubu            MipLogLevel=2; StrongBranching=3
+ 919 |    24.1        115     ok better   d33858f4 |            71320             71320    0.0000 | pre_neos-3216931-puriri          MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 920 |     0.9          1     ok better   169d02c2 |              453               453    0.0000 | pre_neos-3381206-awhea           MipLogLevel=2; StrongBranching=3
+ 921 |    47.1       1054     ok better   78df27b1 |          0.06725           0.06725    0.0000 | pre_neos-3402294-bobin           MipLogLevel=2; StrongBranching=3
+ 922 |   157.4       7053     ok better   8267b185 |            -34.7             -34.7    0.0000 | pre_neos-3555904-turama          MipLogLevel=2; StrongBranching=3
+ 923 |    11.0       2776     ok better   23fc234f |        988585.62         988585.62    0.0000 | pre_neos-3627168-kasai           MipLogLevel=2; StrongBranching=3
+ 924 |   210.6        538     ok     ok   444a17c1 |            1e+20             1e+20        -- | pre_neos-3988577-wolgan          MipLogLevel=2; StrongBranching=3
+ 925 |    55.7         15     ok better   db13d287 |           2.1416            2.1416    0.0000 | pre_neos-4300652-rahue           MipLogLevel=2; StrongBranching=3
+ 926 |   155.2         16     ok better   d9c817b2 |         33.38473          33.38473    0.0000 | pre_neos-4387871-tavua           MipLogLevel=2; StrongBranching=3
+ 927 |    22.8          3     ok better   eaf62a00 |        45.370167         45.370167    0.0000 | pre_neos-4413714-turia           MipLogLevel=2; StrongBranching=3
+ 928 |    63.6        367     ok better   2a4e15b4 |             61.6              61.6    0.0000 | pre_neos-4532248-waihi           MipLogLevel=2; StrongBranching=3
+ 929 |   123.7       1971     ok better   265bac24 |        27265.706         27265.706    0.0000 | pre_neos-4647030-tutaki          MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 930 |    12.3       1126     ok better    5e5166d |       25009.6634        25009.6634    0.0000 | pre_neos-4722843-widden          MipLogLevel=2; StrongBranching=3
+ 931 |    34.9      19518     ok better   a1dfa7ee |        283627957         283627957    0.0000 | pre_neos-4738912-atrato          MipLogLevel=2; StrongBranching=3
+ 932 |    48.6        431     ok better    ca94309 |       1613.03885        1613.03885    0.0000 | pre_neos-4763324-toguru          MipLogLevel=2; StrongBranching=3
+ 933 |   368.2     249937     ok better   316b8a47 |          2612710           2612710    0.0000 | pre_neos-4954672-berkel          MipLogLevel=2; StrongBranching=3
+ 934 |    87.6         15     ok better   46314dd7 |              182               182    0.0000 | pre_neos-5052403-cygnet          MipLogLevel=2; StrongBranching=3
+ 935 |  1379.2     105379     ok better   eb60f47f |             6260              6260    0.0000 | pre_neos-5093327-huahum          MipLogLevel=2; StrongBranching=3
+ 936 |   191.2      69955     ok better   f35792e3 |             3645              3645    0.0000 | pre_neos-5107597-kakapo          MipLogLevel=2; StrongBranching=3
+ 937 |   111.4      17664     ok better    baab635 |      0.110287132       0.110287132    0.0000 | pre_neos-5188808-nattai          MipLogLevel=2; StrongBranching=3
+ 938 |   210.1      46868     ok better   c49e0cc0 |      0.003835496       0.003835496    0.0000 | pre_neos-5195221-niemur          MipLogLevel=2; StrongBranching=3
+ 939 |     1.8          1     ok better   f79e215f |              214               214    0.0000 | pre_net12                        MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 940 |   110.8         51     ok better   3e709b80 |              242               242    0.0000 | pre_netdiversion                 MipLogLevel=2; StrongBranching=3
+ 941 |    53.9       1688     ok better   16e51e78 |              231               231    0.0000 | pre_nexp-150-20-8-5              MipLogLevel=2; StrongBranching=3
+ 942 |   797.1       1822     ok better   abe2c8e7 |                0                 0    0.0000 | pre_ns1116954                    MipLogLevel=2; StrongBranching=3
+ 943 |     3.9        127     ok better   8d2c4170 |                2                 2    0.0000 | pre_ns1208400                    MipLogLevel=2; StrongBranching=3
+ 944 |   126.2         51     ok better   ef1255cc |      -1524.33333       -1524.33333    0.0000 | pre_ns1644855                    MipLogLevel=2; StrongBranching=3
+ 945 |   804.8        518     ok better   aaeafd0a |      -549.214385       -549.214385    0.0000 | pre_ns1760995                    MipLogLevel=2; StrongBranching=3
+ 946 |    12.2       1960     ok better   d52509b3 |            20622             20622    0.0000 | pre_ns1830653                    MipLogLevel=2; StrongBranching=3
+ 947 |    30.3       3902     ok better   30c22a2e |                0                 0    0.0000 | pre_ns1952667                    MipLogLevel=2; StrongBranching=3
+ 948 |     1.2        421     ok better   f92116b0 |            53905             53905    0.0000 | pre_nu25-pr12                    MipLogLevel=2; StrongBranching=3
+ 949 |     7.2          7     ok better   bd563006 |               58                58    0.0000 | pre_nursesched-sprint02          MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 950 |     2.3          1     ok better   6370398e |            16862             16862    0.0000 | pre_nw04                         MipLogLevel=2; StrongBranching=3
+ 951 |     0.7          1     ok better   9f8bb2ff |            15078             15078    0.0000 | pre_p200x1188c                   MipLogLevel=2; StrongBranching=3
+ 952 |     3.6          1     ok better   e94e48d4 |                1                 1    0.0000 | pre_peg-solitaire-a3             MipLogLevel=2; StrongBranching=3
+ 953 |     5.5        656     ok better   abecb930 |      -14339.3534       -14339.3534    0.0000 | pre_pg5_34                       MipLogLevel=2; StrongBranching=3
+ 954 |     2.6        373     ok better   356805aa |      -8674.34261       -8674.34261    0.0000 | pre_pg                           MipLogLevel=2; StrongBranching=3
+ 955 |  1776.3      16895     ok better   7726327e |       2623271.33        2623271.33    0.0000 | pre_physiciansched3-3            MipLogLevel=2; StrongBranching=3
+ 956 |     0.9          1     ok better   dc3992af |            49324             49324    0.0000 | pre_physiciansched6-2            MipLogLevel=2; StrongBranching=3
+ 957 |     3.1          1     ok better   e632f4ae |           125055            125055    0.0000 | pre_piperout-08                  MipLogLevel=2; StrongBranching=3
+ 958 |     5.2          1     ok better   bb0af971 |             8124              8124    0.0000 | pre_piperout-27                  MipLogLevel=2; StrongBranching=3
+ 959 |     8.3     176149     ok better   30ad65ec |               11                11    0.0000 | pre_pk1                          MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 960 |  1800.0      57594   stop better   6e3ec6ff |             1752        1742.51341    0.5415 | pre_proteindesign122trx11p8      MipLogLevel=2; StrongBranching=3
+ 961 |     3.5          5     ok better   d0ace8f6 |              340               340    0.0000 | pre_qap10                        MipLogLevel=2; StrongBranching=3
+ 962 |    76.0      30585     ok better   5bc73cb6 |            17566             17566    0.0000 | pre_radiationm18-12-05           MipLogLevel=2; StrongBranching=3
+ 963 |   316.9         47     ok better    b065a49 |      -70.5699643       -70.5699643    0.0000 | pre_rail01                       MipLogLevel=2; StrongBranching=3
+ 964 |  1800.0        191   stop better   75df5d6b |      -200.388802       -202.858649       1.2 | pre_rail02                       MipLogLevel=2; StrongBranching=3
+ 965 |    71.3       2225     ok better   9a8088fb |              174               174    0.0000 | pre_rail507                      MipLogLevel=2; StrongBranching=3
+ 966 |   115.8      44727     ok better   d2a1e1f8 |             3712              3712    0.0000 | pre_ran14x18-disj-8              MipLogLevel=2; StrongBranching=3
+ 967 |    71.9      29724     ok better   3df04c23 |       165395.275        165395.275    0.0000 | pre_rd-rplusc-21                 MipLogLevel=2; StrongBranching=3
+ 968 |  1097.0    1051095     ok better   1cc8ca2c |      -36800603.2       -36800603.2    0.0000 | pre_reblock115                   MipLogLevel=2; StrongBranching=3
+ 969 |    13.5       1399     ok better   6f9cf0ea |              423               423    0.0000 | pre_rmatr100-p10                 MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 970 |   110.2      84418     ok better   9467a9a5 |         -6020203          -6020203    0.0000 | pre_rocI-4-11                    MipLogLevel=2; StrongBranching=3
+ 971 |    45.0       4683     ok better   770e61ae |            11460             11460    0.0000 | pre_rococoC10-001000             MipLogLevel=2; StrongBranching=3
+ 972 |    43.1       1439     ok better   d136ec0b |      -63.2084921       -63.2084921    0.0000 | pre_roi2alpha3n4                 MipLogLevel=2; StrongBranching=3
+ 973 |  1800.0      12156   stop better   8573c33c |      -52.3222744       -55.5684814       5.8 | pre_roi5alpha10n8                MipLogLevel=2; StrongBranching=3
+ 974 |     7.5        778     ok better   1d0922ef |            12890             12890    0.0000 | pre_roll3000                     MipLogLevel=2; StrongBranching=3
+ 975 |    78.5        195     ok better   691a96db |     -0.171780003      -0.171780003    0.0000 | pre_s250r10                      MipLogLevel=2; StrongBranching=3
+ 976 |    58.5        501     ok better   7e20d7d4 |              -19               -19    0.0000 | pre_satellites2-40               MipLogLevel=2; StrongBranching=3
+ 977 |    49.4        576     ok better   dd6b8916 |              -19               -19    0.0000 | pre_satellites2-60-fs            MipLogLevel=2; StrongBranching=3
+ 978 |   152.5          1     ok better   792804d2 |           3217.7            3217.7    0.0000 | pre_savsched1                    MipLogLevel=2; StrongBranching=3
+ 979 |   702.1     346825     ok better   61600c8a |      -230.989162       -230.989162    0.0000 | pre_sct2                         MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 980 |    15.4       1647     ok better   cf7e57a6 |       410.763701        410.763701    0.0000 | pre_seymour1                     MipLogLevel=2; StrongBranching=3
+ 981 |  1561.8     154158     ok better   f0270ddd |              423               423    0.0000 | pre_seymour                      MipLogLevel=2; StrongBranching=3
+ 982 |   982.5      28998     ok better   71d23dc0 |       8128831.18        8128831.18    0.0000 | pre_sing44                       MipLogLevel=2; StrongBranching=3
+ 983 |   912.7      29118     ok better   b409ab15 |       7753674.85        7753674.85    0.0000 | pre_sing326                      MipLogLevel=2; StrongBranching=3
+ 984 |   305.9      20796     ok better   5bc3300b |        660705646         660705646    0.0000 | pre_sp97ar                       MipLogLevel=2; StrongBranching=3
+ 985 |   140.1      13297     ok better   17cf2c74 |        529740623         529740623    0.0000 | pre_sp98ar                       MipLogLevel=2; StrongBranching=3
+ 986 |     0.2          1     ok better   87c5061f |               69                69    0.0000 | pre_sp150x300d                   MipLogLevel=2; StrongBranching=3
+ 987 |    66.3          1     ok better   72d67a49 |             -394              -394    0.0000 | pre_splice1k1                    MipLogLevel=2; StrongBranching=3
+ 988 |  1615.9       2898     ok better   43edc9cc |               15                15    0.0000 | pre_square41                     MipLogLevel=2; StrongBranching=3
+ 989 |   117.1        758     ok better    ba31c8a |       51906.4774        51906.4774    0.0000 | pre_supportcase6                 MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+ 990 |    36.8          3     ok better   b6dfc955 |      -1132.22325       -1132.22325    0.0000 | pre_supportcase7                 MipLogLevel=2; StrongBranching=3
+ 991 |     4.3         31     ok better    afed7d1 |               48                48    0.0000 | pre_supportcase18                MipLogLevel=2; StrongBranching=3
+ 992 |  1800.0    1467546   stop better   901cb48a |       1745.12418        1626.62216       6.8 | pre_supportcase26                MipLogLevel=2; StrongBranching=3
+ 993 |    27.5       3963     ok better   8c1b013f |             -345              -345    0.0000 | pre_supportcase33                MipLogLevel=2; StrongBranching=3
+ 994 |   217.7      26424     ok better   87c53e49 |       24256.3123        24256.3123    0.0000 | pre_supportcase40                MipLogLevel=2; StrongBranching=3
+ 995 |   898.3     274701     ok better    d6f52bc |       7.75863072        7.75863072    0.0000 | pre_supportcase42                MipLogLevel=2; StrongBranching=3
+ 996 |     4.9       1150     ok better   c11ef155 |       379.071296        379.071296    0.0000 | pre_swath1                       MipLogLevel=2; StrongBranching=3
+ 997 |    42.0      14403     ok better   a52b5783 |       397.761344        397.761344    0.0000 | pre_swath3                       MipLogLevel=2; StrongBranching=3
+ 998 |   105.1        112     ok better   3553aaad |       24.1631944        24.1631944    0.0000 | pre_tbfp-network                 MipLogLevel=2; StrongBranching=3
+ 999 |   214.9          1     ok better   c3384818 |            40417             40417    0.0000 | pre_thor50dday                   MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+1000 |    23.4      15649     ok better   c91a2fee |           764772            764772    0.0000 | pre_timtab1                      MipLogLevel=2; StrongBranching=3
+1001 |    86.0     116524     ok better   d9ff0977 |           130596            130596    0.0000 | pre_tr12-30                      MipLogLevel=2; StrongBranching=3
+1002 |  1800.0    1169917   stop better   6fc4f063 |            72200        41015.7759      43.2 | pre_traininstance2               MipLogLevel=2; StrongBranching=3
+1003 |    12.6      57191     ok better   9f7ef07a |            28290             28290    0.0000 | pre_traininstance6               MipLogLevel=2; StrongBranching=3
+1004 |   214.3      19803     ok better   f85024c5 |          5189487           5189487    0.0000 | pre_trento1                      MipLogLevel=2; StrongBranching=3
+1005 |    11.3          1     ok better   4d020f04 |          22.8681           22.8681    0.0000 | pre_triptim1                     MipLogLevel=2; StrongBranching=3
+1006 |    41.5       2919     ok better   1751800f |       11507.4051        11507.4051    0.0000 | pre_uccase12                     MipLogLevel=2; StrongBranching=3
+1007 |   162.3      16830     ok better   712fdfb1 |              314               314    0.0000 | pre_uct-subprob                  MipLogLevel=2; StrongBranching=3
+1008 |    44.0          8     ok better   e510e64d |       19635558.2        19635558.2    0.0000 | pre_unitcal_7                    MipLogLevel=2; StrongBranching=3
+1009 |   293.4     279633     ok better   fb375b21 |         -149.375          -149.375    0.0000 | pre_var-smallemery-m6j6          MipLogLevel=2; StrongBranching=3
+-----+---------------------------------------------+----------------------------------------------+-----------------
+
+Total problems:   1010
+      solved  :    856
+      stopped :    154
+      failed  :      0
+
+Total time    : 415025.2
+      geomean :     82.38 (all problems)
+      geomean :     44.09 (all solved)
+
+Total nodes   : 1477818388.0
+      geomean :   6689.62 (all problems)
+      geomean :   2713.21 (all solved)
+
+Time limit    :   1800.0
+Parameters    : WriteSolZeros=0; Threads=12; RelGap=0
